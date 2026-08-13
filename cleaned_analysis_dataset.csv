@@ -1,0 +1,921 @@
+id,age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,ca,thal,num,heart_disease,heart_disease_label,age_group
+1,63,Male,Cleveland,typical angina,145.0,233.0,1.0,lv hypertrophy,150.0,0.0,2.3,downsloping,0.0,fixed defect,0,0,No heart disease,55–64
+2,67,Male,Cleveland,asymptomatic,160.0,286.0,0.0,lv hypertrophy,108.0,1.0,1.5,flat,3.0,normal,2,1,Heart disease,65+
+3,67,Male,Cleveland,asymptomatic,120.0,229.0,0.0,lv hypertrophy,129.0,1.0,2.6,flat,2.0,reversable defect,1,1,Heart disease,65+
+4,37,Male,Cleveland,non-anginal,130.0,250.0,0.0,normal,187.0,0.0,3.5,downsloping,0.0,normal,0,0,No heart disease,<45
+5,41,Female,Cleveland,atypical angina,130.0,204.0,0.0,lv hypertrophy,172.0,0.0,1.4,upsloping,0.0,normal,0,0,No heart disease,<45
+6,56,Male,Cleveland,atypical angina,120.0,236.0,0.0,normal,178.0,0.0,0.8,upsloping,0.0,normal,0,0,No heart disease,55–64
+7,62,Female,Cleveland,asymptomatic,140.0,268.0,0.0,lv hypertrophy,160.0,0.0,3.6,downsloping,2.0,normal,3,1,Heart disease,55–64
+8,57,Female,Cleveland,asymptomatic,120.0,354.0,0.0,normal,163.0,1.0,0.6,upsloping,0.0,normal,0,0,No heart disease,55–64
+9,63,Male,Cleveland,asymptomatic,130.0,254.0,0.0,lv hypertrophy,147.0,0.0,1.4,flat,1.0,reversable defect,2,1,Heart disease,55–64
+10,53,Male,Cleveland,asymptomatic,140.0,203.0,1.0,lv hypertrophy,155.0,1.0,3.1,downsloping,0.0,reversable defect,1,1,Heart disease,45–54
+11,57,Male,Cleveland,asymptomatic,140.0,192.0,0.0,normal,148.0,0.0,0.4,flat,0.0,fixed defect,0,0,No heart disease,55–64
+12,56,Female,Cleveland,atypical angina,140.0,294.0,0.0,lv hypertrophy,153.0,0.0,1.3,flat,0.0,normal,0,0,No heart disease,55–64
+13,56,Male,Cleveland,non-anginal,130.0,256.0,1.0,lv hypertrophy,142.0,1.0,0.6,flat,1.0,fixed defect,2,1,Heart disease,55–64
+14,44,Male,Cleveland,atypical angina,120.0,263.0,0.0,normal,173.0,0.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,<45
+15,52,Male,Cleveland,non-anginal,172.0,199.0,1.0,normal,162.0,0.0,0.5,upsloping,0.0,reversable defect,0,0,No heart disease,45–54
+16,57,Male,Cleveland,non-anginal,150.0,168.0,0.0,normal,174.0,0.0,1.6,upsloping,0.0,normal,0,0,No heart disease,55–64
+17,48,Male,Cleveland,atypical angina,110.0,229.0,0.0,normal,168.0,0.0,1.0,downsloping,0.0,reversable defect,1,1,Heart disease,45–54
+18,54,Male,Cleveland,asymptomatic,140.0,239.0,0.0,normal,160.0,0.0,1.2,upsloping,0.0,normal,0,0,No heart disease,45–54
+19,48,Female,Cleveland,non-anginal,130.0,275.0,0.0,normal,139.0,0.0,0.2,upsloping,0.0,normal,0,0,No heart disease,45–54
+20,49,Male,Cleveland,atypical angina,130.0,266.0,0.0,normal,171.0,0.0,0.6,upsloping,0.0,normal,0,0,No heart disease,45–54
+21,64,Male,Cleveland,typical angina,110.0,211.0,0.0,lv hypertrophy,144.0,1.0,1.8,flat,0.0,normal,0,0,No heart disease,55–64
+22,58,Female,Cleveland,typical angina,150.0,283.0,1.0,lv hypertrophy,162.0,0.0,1.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+23,58,Male,Cleveland,atypical angina,120.0,284.0,0.0,lv hypertrophy,160.0,0.0,1.8,flat,0.0,normal,1,1,Heart disease,55–64
+24,58,Male,Cleveland,non-anginal,132.0,224.0,0.0,lv hypertrophy,173.0,0.0,3.2,upsloping,2.0,reversable defect,3,1,Heart disease,55–64
+25,60,Male,Cleveland,asymptomatic,130.0,206.0,0.0,lv hypertrophy,132.0,1.0,2.4,flat,2.0,reversable defect,4,1,Heart disease,55–64
+26,50,Female,Cleveland,non-anginal,120.0,219.0,0.0,normal,158.0,0.0,1.6,flat,0.0,normal,0,0,No heart disease,45–54
+27,58,Female,Cleveland,non-anginal,120.0,340.0,0.0,normal,172.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+28,66,Female,Cleveland,typical angina,150.0,226.0,0.0,normal,114.0,0.0,2.6,downsloping,0.0,normal,0,0,No heart disease,65+
+29,43,Male,Cleveland,asymptomatic,150.0,247.0,0.0,normal,171.0,0.0,1.5,upsloping,0.0,normal,0,0,No heart disease,<45
+30,40,Male,Cleveland,asymptomatic,110.0,167.0,0.0,lv hypertrophy,114.0,1.0,2.0,flat,0.0,reversable defect,3,1,Heart disease,<45
+31,69,Female,Cleveland,typical angina,140.0,239.0,0.0,normal,151.0,0.0,1.8,upsloping,2.0,normal,0,0,No heart disease,65+
+32,60,Male,Cleveland,asymptomatic,117.0,230.0,1.0,normal,160.0,1.0,1.4,upsloping,2.0,reversable defect,2,1,Heart disease,55–64
+33,64,Male,Cleveland,non-anginal,140.0,335.0,0.0,normal,158.0,0.0,0.0,upsloping,0.0,normal,1,1,Heart disease,55–64
+34,59,Male,Cleveland,asymptomatic,135.0,234.0,0.0,normal,161.0,0.0,0.5,flat,0.0,reversable defect,0,0,No heart disease,55–64
+35,44,Male,Cleveland,non-anginal,130.0,233.0,0.0,normal,179.0,1.0,0.4,upsloping,0.0,normal,0,0,No heart disease,<45
+36,42,Male,Cleveland,asymptomatic,140.0,226.0,0.0,normal,178.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+37,43,Male,Cleveland,asymptomatic,120.0,177.0,0.0,lv hypertrophy,120.0,1.0,2.5,flat,0.0,reversable defect,3,1,Heart disease,<45
+38,57,Male,Cleveland,asymptomatic,150.0,276.0,0.0,lv hypertrophy,112.0,1.0,0.6,flat,1.0,fixed defect,1,1,Heart disease,55–64
+39,55,Male,Cleveland,asymptomatic,132.0,353.0,0.0,normal,132.0,1.0,1.2,flat,1.0,reversable defect,3,1,Heart disease,55–64
+40,61,Male,Cleveland,non-anginal,150.0,243.0,1.0,normal,137.0,1.0,1.0,flat,0.0,normal,0,0,No heart disease,55–64
+41,65,Female,Cleveland,asymptomatic,150.0,225.0,0.0,lv hypertrophy,114.0,0.0,1.0,flat,3.0,reversable defect,4,1,Heart disease,65+
+42,40,Male,Cleveland,typical angina,140.0,199.0,0.0,normal,178.0,1.0,1.4,upsloping,0.0,reversable defect,0,0,No heart disease,<45
+43,71,Female,Cleveland,atypical angina,160.0,302.0,0.0,normal,162.0,0.0,0.4,upsloping,2.0,normal,0,0,No heart disease,65+
+44,59,Male,Cleveland,non-anginal,150.0,212.0,1.0,normal,157.0,0.0,1.6,upsloping,0.0,normal,0,0,No heart disease,55–64
+45,61,Female,Cleveland,asymptomatic,130.0,330.0,0.0,lv hypertrophy,169.0,0.0,0.0,upsloping,0.0,normal,1,1,Heart disease,55–64
+46,58,Male,Cleveland,non-anginal,112.0,230.0,0.0,lv hypertrophy,165.0,0.0,2.5,flat,1.0,reversable defect,4,1,Heart disease,55–64
+47,51,Male,Cleveland,non-anginal,110.0,175.0,0.0,normal,123.0,0.0,0.6,upsloping,0.0,normal,0,0,No heart disease,45–54
+48,50,Male,Cleveland,asymptomatic,150.0,243.0,0.0,lv hypertrophy,128.0,0.0,2.6,flat,0.0,reversable defect,4,1,Heart disease,45–54
+49,65,Female,Cleveland,non-anginal,140.0,417.0,1.0,lv hypertrophy,157.0,0.0,0.8,upsloping,1.0,normal,0,0,No heart disease,65+
+50,53,Male,Cleveland,non-anginal,130.0,197.0,1.0,lv hypertrophy,152.0,0.0,1.2,downsloping,0.0,normal,0,0,No heart disease,45–54
+51,41,Female,Cleveland,atypical angina,105.0,198.0,0.0,normal,168.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,<45
+52,65,Male,Cleveland,asymptomatic,120.0,177.0,0.0,normal,140.0,0.0,0.4,upsloping,0.0,reversable defect,0,0,No heart disease,65+
+53,44,Male,Cleveland,asymptomatic,112.0,290.0,0.0,lv hypertrophy,153.0,0.0,0.0,upsloping,1.0,normal,2,1,Heart disease,<45
+54,44,Male,Cleveland,atypical angina,130.0,219.0,0.0,lv hypertrophy,188.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+55,60,Male,Cleveland,asymptomatic,130.0,253.0,0.0,normal,144.0,1.0,1.4,upsloping,1.0,reversable defect,1,1,Heart disease,55–64
+56,54,Male,Cleveland,asymptomatic,124.0,266.0,0.0,lv hypertrophy,109.0,1.0,2.2,flat,1.0,reversable defect,1,1,Heart disease,45–54
+57,50,Male,Cleveland,non-anginal,140.0,233.0,0.0,normal,163.0,0.0,0.6,flat,1.0,reversable defect,1,1,Heart disease,45–54
+58,41,Male,Cleveland,asymptomatic,110.0,172.0,0.0,lv hypertrophy,158.0,0.0,0.0,upsloping,0.0,reversable defect,1,1,Heart disease,<45
+59,54,Male,Cleveland,non-anginal,125.0,273.0,0.0,lv hypertrophy,152.0,0.0,0.5,downsloping,1.0,normal,0,0,No heart disease,45–54
+60,51,Male,Cleveland,typical angina,125.0,213.0,0.0,lv hypertrophy,125.0,1.0,1.4,upsloping,1.0,normal,0,0,No heart disease,45–54
+61,51,Female,Cleveland,asymptomatic,130.0,305.0,0.0,normal,142.0,1.0,1.2,flat,0.0,reversable defect,2,1,Heart disease,45–54
+62,46,Female,Cleveland,non-anginal,142.0,177.0,0.0,lv hypertrophy,160.0,1.0,1.4,downsloping,0.0,normal,0,0,No heart disease,45–54
+63,58,Male,Cleveland,asymptomatic,128.0,216.0,0.0,lv hypertrophy,131.0,1.0,2.2,flat,3.0,reversable defect,1,1,Heart disease,55–64
+64,54,Female,Cleveland,non-anginal,135.0,304.0,1.0,normal,170.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+65,54,Male,Cleveland,asymptomatic,120.0,188.0,0.0,normal,113.0,0.0,1.4,flat,1.0,reversable defect,2,1,Heart disease,45–54
+66,60,Male,Cleveland,asymptomatic,145.0,282.0,0.0,lv hypertrophy,142.0,1.0,2.8,flat,2.0,reversable defect,2,1,Heart disease,55–64
+67,60,Male,Cleveland,non-anginal,140.0,185.0,0.0,lv hypertrophy,155.0,0.0,3.0,flat,0.0,normal,1,1,Heart disease,55–64
+68,54,Male,Cleveland,non-anginal,150.0,232.0,0.0,lv hypertrophy,165.0,0.0,1.6,upsloping,0.0,reversable defect,0,0,No heart disease,45–54
+69,59,Male,Cleveland,asymptomatic,170.0,326.0,0.0,lv hypertrophy,140.0,1.0,3.4,downsloping,0.0,reversable defect,2,1,Heart disease,55–64
+70,46,Male,Cleveland,non-anginal,150.0,231.0,0.0,normal,147.0,0.0,3.6,flat,0.0,normal,1,1,Heart disease,45–54
+71,65,Female,Cleveland,non-anginal,155.0,269.0,0.0,normal,148.0,0.0,0.8,upsloping,0.0,normal,0,0,No heart disease,65+
+72,67,Male,Cleveland,asymptomatic,125.0,254.0,1.0,normal,163.0,0.0,0.2,flat,2.0,reversable defect,3,1,Heart disease,65+
+73,62,Male,Cleveland,asymptomatic,120.0,267.0,0.0,normal,99.0,1.0,1.8,flat,2.0,reversable defect,1,1,Heart disease,55–64
+74,65,Male,Cleveland,asymptomatic,110.0,248.0,0.0,lv hypertrophy,158.0,0.0,0.6,upsloping,2.0,fixed defect,1,1,Heart disease,65+
+75,44,Male,Cleveland,asymptomatic,110.0,197.0,0.0,lv hypertrophy,177.0,0.0,0.0,upsloping,1.0,normal,1,1,Heart disease,<45
+76,65,Female,Cleveland,non-anginal,160.0,360.0,0.0,lv hypertrophy,151.0,0.0,0.8,upsloping,0.0,normal,0,0,No heart disease,65+
+77,60,Male,Cleveland,asymptomatic,125.0,258.0,0.0,lv hypertrophy,141.0,1.0,2.8,flat,1.0,reversable defect,1,1,Heart disease,55–64
+78,51,Female,Cleveland,non-anginal,140.0,308.0,0.0,lv hypertrophy,142.0,0.0,1.5,upsloping,1.0,normal,0,0,No heart disease,45–54
+79,48,Male,Cleveland,atypical angina,130.0,245.0,0.0,lv hypertrophy,180.0,0.0,0.2,flat,0.0,normal,0,0,No heart disease,45–54
+80,58,Male,Cleveland,asymptomatic,150.0,270.0,0.0,lv hypertrophy,111.0,1.0,0.8,upsloping,0.0,reversable defect,3,1,Heart disease,55–64
+81,45,Male,Cleveland,asymptomatic,104.0,208.0,0.0,lv hypertrophy,148.0,1.0,3.0,flat,0.0,normal,0,0,No heart disease,45–54
+82,53,Female,Cleveland,asymptomatic,130.0,264.0,0.0,lv hypertrophy,143.0,0.0,0.4,flat,0.0,normal,0,0,No heart disease,45–54
+83,39,Male,Cleveland,non-anginal,140.0,321.0,0.0,lv hypertrophy,182.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+84,68,Male,Cleveland,non-anginal,180.0,274.0,1.0,lv hypertrophy,150.0,1.0,1.6,flat,0.0,reversable defect,3,1,Heart disease,65+
+85,52,Male,Cleveland,atypical angina,120.0,325.0,0.0,normal,172.0,0.0,0.2,upsloping,0.0,normal,0,0,No heart disease,45–54
+86,44,Male,Cleveland,non-anginal,140.0,235.0,0.0,lv hypertrophy,180.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+87,47,Male,Cleveland,non-anginal,138.0,257.0,0.0,lv hypertrophy,156.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+88,53,Female,Cleveland,non-anginal,128.0,216.0,0.0,lv hypertrophy,115.0,0.0,0.0,upsloping,0.0,,0,0,No heart disease,45–54
+89,53,Female,Cleveland,asymptomatic,138.0,234.0,0.0,lv hypertrophy,160.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+90,51,Female,Cleveland,non-anginal,130.0,256.0,0.0,lv hypertrophy,149.0,0.0,0.5,upsloping,0.0,normal,0,0,No heart disease,45–54
+91,66,Male,Cleveland,asymptomatic,120.0,302.0,0.0,lv hypertrophy,151.0,0.0,0.4,flat,0.0,normal,0,0,No heart disease,65+
+92,62,Female,Cleveland,asymptomatic,160.0,164.0,0.0,lv hypertrophy,145.0,0.0,6.2,downsloping,3.0,reversable defect,3,1,Heart disease,55–64
+93,62,Male,Cleveland,non-anginal,130.0,231.0,0.0,normal,146.0,0.0,1.8,flat,3.0,reversable defect,0,0,No heart disease,55–64
+94,44,Female,Cleveland,non-anginal,108.0,141.0,0.0,normal,175.0,0.0,0.6,flat,0.0,normal,0,0,No heart disease,<45
+95,63,Female,Cleveland,non-anginal,135.0,252.0,0.0,lv hypertrophy,172.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+96,52,Male,Cleveland,asymptomatic,128.0,255.0,0.0,normal,161.0,1.0,0.0,upsloping,1.0,reversable defect,1,1,Heart disease,45–54
+97,59,Male,Cleveland,asymptomatic,110.0,239.0,0.0,lv hypertrophy,142.0,1.0,1.2,flat,1.0,reversable defect,2,1,Heart disease,55–64
+98,60,Female,Cleveland,asymptomatic,150.0,258.0,0.0,lv hypertrophy,157.0,0.0,2.6,flat,2.0,reversable defect,3,1,Heart disease,55–64
+99,52,Male,Cleveland,atypical angina,134.0,201.0,0.0,normal,158.0,0.0,0.8,upsloping,1.0,normal,0,0,No heart disease,45–54
+100,48,Male,Cleveland,asymptomatic,122.0,222.0,0.0,lv hypertrophy,186.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+101,45,Male,Cleveland,asymptomatic,115.0,260.0,0.0,lv hypertrophy,185.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+102,34,Male,Cleveland,typical angina,118.0,182.0,0.0,lv hypertrophy,174.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+103,57,Female,Cleveland,asymptomatic,128.0,303.0,0.0,lv hypertrophy,159.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,55–64
+104,71,Female,Cleveland,non-anginal,110.0,265.0,1.0,lv hypertrophy,130.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,65+
+105,49,Male,Cleveland,non-anginal,120.0,188.0,0.0,normal,139.0,0.0,2.0,flat,3.0,reversable defect,3,1,Heart disease,45–54
+106,54,Male,Cleveland,atypical angina,108.0,309.0,0.0,normal,156.0,0.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,45–54
+107,59,Male,Cleveland,asymptomatic,140.0,177.0,0.0,normal,162.0,1.0,0.0,upsloping,1.0,reversable defect,2,1,Heart disease,55–64
+108,57,Male,Cleveland,non-anginal,128.0,229.0,0.0,lv hypertrophy,150.0,0.0,0.4,flat,1.0,reversable defect,1,1,Heart disease,55–64
+109,61,Male,Cleveland,asymptomatic,120.0,260.0,0.0,normal,140.0,1.0,3.6,flat,1.0,reversable defect,2,1,Heart disease,55–64
+110,39,Male,Cleveland,asymptomatic,118.0,219.0,0.0,normal,140.0,0.0,1.2,flat,0.0,reversable defect,3,1,Heart disease,<45
+111,61,Female,Cleveland,asymptomatic,145.0,307.0,0.0,lv hypertrophy,146.0,1.0,1.0,flat,0.0,reversable defect,1,1,Heart disease,55–64
+112,56,Male,Cleveland,asymptomatic,125.0,249.0,1.0,lv hypertrophy,144.0,1.0,1.2,flat,1.0,normal,1,1,Heart disease,55–64
+113,52,Male,Cleveland,typical angina,118.0,186.0,0.0,lv hypertrophy,190.0,0.0,0.0,flat,0.0,fixed defect,0,0,No heart disease,45–54
+114,43,Female,Cleveland,asymptomatic,132.0,341.0,1.0,lv hypertrophy,136.0,1.0,3.0,flat,0.0,reversable defect,2,1,Heart disease,<45
+115,62,Female,Cleveland,non-anginal,130.0,263.0,0.0,normal,97.0,0.0,1.2,flat,1.0,reversable defect,2,1,Heart disease,55–64
+116,41,Male,Cleveland,atypical angina,135.0,203.0,0.0,normal,132.0,0.0,0.0,flat,0.0,fixed defect,0,0,No heart disease,<45
+117,58,Male,Cleveland,non-anginal,140.0,211.0,1.0,lv hypertrophy,165.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+118,35,Female,Cleveland,asymptomatic,138.0,183.0,0.0,normal,182.0,0.0,1.4,upsloping,0.0,normal,0,0,No heart disease,<45
+119,63,Male,Cleveland,asymptomatic,130.0,330.0,1.0,lv hypertrophy,132.0,1.0,1.8,upsloping,3.0,reversable defect,3,1,Heart disease,55–64
+120,65,Male,Cleveland,asymptomatic,135.0,254.0,0.0,lv hypertrophy,127.0,0.0,2.8,flat,1.0,reversable defect,2,1,Heart disease,65+
+121,48,Male,Cleveland,asymptomatic,130.0,256.0,1.0,lv hypertrophy,150.0,1.0,0.0,upsloping,2.0,reversable defect,3,1,Heart disease,45–54
+122,63,Female,Cleveland,asymptomatic,150.0,407.0,0.0,lv hypertrophy,154.0,0.0,4.0,flat,3.0,reversable defect,4,1,Heart disease,55–64
+123,51,Male,Cleveland,non-anginal,100.0,222.0,0.0,normal,143.0,1.0,1.2,flat,0.0,normal,0,0,No heart disease,45–54
+124,55,Male,Cleveland,asymptomatic,140.0,217.0,0.0,normal,111.0,1.0,5.6,downsloping,0.0,reversable defect,3,1,Heart disease,55–64
+125,65,Male,Cleveland,typical angina,138.0,282.0,1.0,lv hypertrophy,174.0,0.0,1.4,flat,1.0,normal,1,1,Heart disease,65+
+126,45,Female,Cleveland,atypical angina,130.0,234.0,0.0,lv hypertrophy,175.0,0.0,0.6,flat,0.0,normal,0,0,No heart disease,45–54
+127,56,Female,Cleveland,asymptomatic,200.0,288.0,1.0,lv hypertrophy,133.0,1.0,4.0,downsloping,2.0,reversable defect,3,1,Heart disease,55–64
+128,54,Male,Cleveland,asymptomatic,110.0,239.0,0.0,normal,126.0,1.0,2.8,flat,1.0,reversable defect,3,1,Heart disease,45–54
+129,44,Male,Cleveland,atypical angina,120.0,220.0,0.0,normal,170.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+130,62,Female,Cleveland,asymptomatic,124.0,209.0,0.0,normal,163.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+131,54,Male,Cleveland,non-anginal,120.0,258.0,0.0,lv hypertrophy,147.0,0.0,0.4,flat,0.0,reversable defect,0,0,No heart disease,45–54
+132,51,Male,Cleveland,non-anginal,94.0,227.0,0.0,normal,154.0,1.0,0.0,upsloping,1.0,reversable defect,0,0,No heart disease,45–54
+133,29,Male,Cleveland,atypical angina,130.0,204.0,0.0,lv hypertrophy,202.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+134,51,Male,Cleveland,asymptomatic,140.0,261.0,0.0,lv hypertrophy,186.0,1.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+135,43,Female,Cleveland,non-anginal,122.0,213.0,0.0,normal,165.0,0.0,0.2,flat,0.0,normal,0,0,No heart disease,<45
+136,55,Female,Cleveland,atypical angina,135.0,250.0,0.0,lv hypertrophy,161.0,0.0,1.4,flat,0.0,normal,0,0,No heart disease,55–64
+137,70,Male,Cleveland,asymptomatic,145.0,174.0,0.0,normal,125.0,1.0,2.6,downsloping,0.0,reversable defect,4,1,Heart disease,65+
+138,62,Male,Cleveland,atypical angina,120.0,281.0,0.0,lv hypertrophy,103.0,0.0,1.4,flat,1.0,reversable defect,3,1,Heart disease,55–64
+139,35,Male,Cleveland,asymptomatic,120.0,198.0,0.0,normal,130.0,1.0,1.6,flat,0.0,reversable defect,1,1,Heart disease,<45
+140,51,Male,Cleveland,non-anginal,125.0,245.0,1.0,lv hypertrophy,166.0,0.0,2.4,flat,0.0,normal,0,0,No heart disease,45–54
+141,59,Male,Cleveland,atypical angina,140.0,221.0,0.0,normal,164.0,1.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+142,59,Male,Cleveland,typical angina,170.0,288.0,0.0,lv hypertrophy,159.0,0.0,0.2,flat,0.0,reversable defect,1,1,Heart disease,55–64
+143,52,Male,Cleveland,atypical angina,128.0,205.0,1.0,normal,184.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+144,64,Male,Cleveland,non-anginal,125.0,309.0,0.0,normal,131.0,1.0,1.8,flat,0.0,reversable defect,1,1,Heart disease,55–64
+145,58,Male,Cleveland,non-anginal,105.0,240.0,0.0,lv hypertrophy,154.0,1.0,0.6,flat,0.0,reversable defect,0,0,No heart disease,55–64
+146,47,Male,Cleveland,non-anginal,108.0,243.0,0.0,normal,152.0,0.0,0.0,upsloping,0.0,normal,1,1,Heart disease,45–54
+147,57,Male,Cleveland,asymptomatic,165.0,289.0,1.0,lv hypertrophy,124.0,0.0,1.0,flat,3.0,reversable defect,4,1,Heart disease,55–64
+148,41,Male,Cleveland,non-anginal,112.0,250.0,0.0,normal,179.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+149,45,Male,Cleveland,atypical angina,128.0,308.0,0.0,lv hypertrophy,170.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+150,60,Female,Cleveland,non-anginal,102.0,318.0,0.0,normal,160.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,55–64
+151,52,Male,Cleveland,typical angina,152.0,298.0,1.0,normal,178.0,0.0,1.2,flat,0.0,reversable defect,0,0,No heart disease,45–54
+152,42,Female,Cleveland,asymptomatic,102.0,265.0,0.0,lv hypertrophy,122.0,0.0,0.6,flat,0.0,normal,0,0,No heart disease,<45
+153,67,Female,Cleveland,non-anginal,115.0,564.0,0.0,lv hypertrophy,160.0,0.0,1.6,flat,0.0,reversable defect,0,0,No heart disease,65+
+154,55,Male,Cleveland,asymptomatic,160.0,289.0,0.0,lv hypertrophy,145.0,1.0,0.8,flat,1.0,reversable defect,4,1,Heart disease,55–64
+155,64,Male,Cleveland,asymptomatic,120.0,246.0,0.0,lv hypertrophy,96.0,1.0,2.2,downsloping,1.0,normal,3,1,Heart disease,55–64
+156,70,Male,Cleveland,asymptomatic,130.0,322.0,0.0,lv hypertrophy,109.0,0.0,2.4,flat,3.0,normal,1,1,Heart disease,65+
+157,51,Male,Cleveland,asymptomatic,140.0,299.0,0.0,normal,173.0,1.0,1.6,upsloping,0.0,reversable defect,1,1,Heart disease,45–54
+158,58,Male,Cleveland,asymptomatic,125.0,300.0,0.0,lv hypertrophy,171.0,0.0,0.0,upsloping,2.0,reversable defect,1,1,Heart disease,55–64
+159,60,Male,Cleveland,asymptomatic,140.0,293.0,0.0,lv hypertrophy,170.0,0.0,1.2,flat,2.0,reversable defect,2,1,Heart disease,55–64
+160,68,Male,Cleveland,non-anginal,118.0,277.0,0.0,normal,151.0,0.0,1.0,upsloping,1.0,reversable defect,0,0,No heart disease,65+
+161,46,Male,Cleveland,atypical angina,101.0,197.0,1.0,normal,156.0,0.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,45–54
+162,77,Male,Cleveland,asymptomatic,125.0,304.0,0.0,lv hypertrophy,162.0,1.0,0.0,upsloping,3.0,normal,4,1,Heart disease,65+
+163,54,Female,Cleveland,non-anginal,110.0,214.0,0.0,normal,158.0,0.0,1.6,flat,0.0,normal,0,0,No heart disease,45–54
+164,58,Female,Cleveland,asymptomatic,100.0,248.0,0.0,lv hypertrophy,122.0,0.0,1.0,flat,0.0,normal,0,0,No heart disease,55–64
+165,48,Male,Cleveland,non-anginal,124.0,255.0,1.0,normal,175.0,0.0,0.0,upsloping,2.0,normal,0,0,No heart disease,45–54
+166,57,Male,Cleveland,asymptomatic,132.0,207.0,0.0,normal,168.0,1.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,55–64
+167,52,Male,Cleveland,non-anginal,138.0,223.0,0.0,normal,169.0,0.0,0.0,upsloping,,normal,0,0,No heart disease,45–54
+168,54,Female,Cleveland,atypical angina,132.0,288.0,1.0,lv hypertrophy,159.0,1.0,0.0,upsloping,1.0,normal,0,0,No heart disease,45–54
+169,35,Male,Cleveland,asymptomatic,126.0,282.0,0.0,lv hypertrophy,156.0,1.0,0.0,upsloping,0.0,reversable defect,1,1,Heart disease,<45
+170,45,Female,Cleveland,atypical angina,112.0,160.0,0.0,normal,138.0,0.0,0.0,flat,0.0,normal,0,0,No heart disease,45–54
+171,70,Male,Cleveland,non-anginal,160.0,269.0,0.0,normal,112.0,1.0,2.9,flat,1.0,reversable defect,3,1,Heart disease,65+
+172,53,Male,Cleveland,asymptomatic,142.0,226.0,0.0,lv hypertrophy,111.0,1.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,45–54
+173,59,Female,Cleveland,asymptomatic,174.0,249.0,0.0,normal,143.0,1.0,0.0,flat,0.0,normal,1,1,Heart disease,55–64
+174,62,Female,Cleveland,asymptomatic,140.0,394.0,0.0,lv hypertrophy,157.0,0.0,1.2,flat,0.0,normal,0,0,No heart disease,55–64
+175,64,Male,Cleveland,asymptomatic,145.0,212.0,0.0,lv hypertrophy,132.0,0.0,2.0,flat,2.0,fixed defect,4,1,Heart disease,55–64
+176,57,Male,Cleveland,asymptomatic,152.0,274.0,0.0,normal,88.0,1.0,1.2,flat,1.0,reversable defect,1,1,Heart disease,55–64
+177,52,Male,Cleveland,asymptomatic,108.0,233.0,1.0,normal,147.0,0.0,0.1,upsloping,3.0,reversable defect,0,0,No heart disease,45–54
+178,56,Male,Cleveland,asymptomatic,132.0,184.0,0.0,lv hypertrophy,105.0,1.0,2.1,flat,1.0,fixed defect,1,1,Heart disease,55–64
+179,43,Male,Cleveland,non-anginal,130.0,315.0,0.0,normal,162.0,0.0,1.9,upsloping,1.0,normal,0,0,No heart disease,<45
+180,53,Male,Cleveland,non-anginal,130.0,246.0,1.0,lv hypertrophy,173.0,0.0,0.0,upsloping,3.0,normal,0,0,No heart disease,45–54
+181,48,Male,Cleveland,asymptomatic,124.0,274.0,0.0,lv hypertrophy,166.0,0.0,0.5,flat,0.0,reversable defect,3,1,Heart disease,45–54
+182,56,Female,Cleveland,asymptomatic,134.0,409.0,0.0,lv hypertrophy,150.0,1.0,1.9,flat,2.0,reversable defect,2,1,Heart disease,55–64
+183,42,Male,Cleveland,typical angina,148.0,244.0,0.0,lv hypertrophy,178.0,0.0,0.8,upsloping,2.0,normal,0,0,No heart disease,<45
+184,59,Male,Cleveland,typical angina,178.0,270.0,0.0,lv hypertrophy,145.0,0.0,4.2,downsloping,0.0,reversable defect,0,0,No heart disease,55–64
+185,60,Female,Cleveland,asymptomatic,158.0,305.0,0.0,lv hypertrophy,161.0,0.0,0.0,upsloping,0.0,normal,1,1,Heart disease,55–64
+186,63,Female,Cleveland,atypical angina,140.0,195.0,0.0,normal,179.0,0.0,0.0,upsloping,2.0,normal,0,0,No heart disease,55–64
+187,42,Male,Cleveland,non-anginal,120.0,240.0,1.0,normal,194.0,0.0,0.8,downsloping,0.0,reversable defect,0,0,No heart disease,<45
+188,66,Male,Cleveland,atypical angina,160.0,246.0,0.0,normal,120.0,1.0,0.0,flat,3.0,fixed defect,2,1,Heart disease,65+
+189,54,Male,Cleveland,atypical angina,192.0,283.0,0.0,lv hypertrophy,195.0,0.0,0.0,upsloping,1.0,reversable defect,1,1,Heart disease,45–54
+190,69,Male,Cleveland,non-anginal,140.0,254.0,0.0,lv hypertrophy,146.0,0.0,2.0,flat,3.0,reversable defect,2,1,Heart disease,65+
+191,50,Male,Cleveland,non-anginal,129.0,196.0,0.0,normal,163.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+192,51,Male,Cleveland,asymptomatic,140.0,298.0,0.0,normal,122.0,1.0,4.2,flat,3.0,reversable defect,3,1,Heart disease,45–54
+193,43,Male,Cleveland,asymptomatic,132.0,247.0,1.0,lv hypertrophy,143.0,1.0,0.1,flat,,reversable defect,1,1,Heart disease,<45
+194,62,Female,Cleveland,asymptomatic,138.0,294.0,1.0,normal,106.0,0.0,1.9,flat,3.0,normal,2,1,Heart disease,55–64
+195,68,Female,Cleveland,non-anginal,120.0,211.0,0.0,lv hypertrophy,115.0,0.0,1.5,flat,0.0,normal,0,0,No heart disease,65+
+196,67,Male,Cleveland,asymptomatic,100.0,299.0,0.0,lv hypertrophy,125.0,1.0,0.9,flat,2.0,normal,3,1,Heart disease,65+
+197,69,Male,Cleveland,typical angina,160.0,234.0,1.0,lv hypertrophy,131.0,0.0,0.1,flat,1.0,normal,0,0,No heart disease,65+
+198,45,Female,Cleveland,asymptomatic,138.0,236.0,0.0,lv hypertrophy,152.0,1.0,0.2,flat,0.0,normal,0,0,No heart disease,45–54
+199,50,Female,Cleveland,atypical angina,120.0,244.0,0.0,normal,162.0,0.0,1.1,upsloping,0.0,normal,0,0,No heart disease,45–54
+200,59,Male,Cleveland,typical angina,160.0,273.0,0.0,lv hypertrophy,125.0,0.0,0.0,upsloping,0.0,normal,1,1,Heart disease,55–64
+201,50,Female,Cleveland,asymptomatic,110.0,254.0,0.0,lv hypertrophy,159.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+202,64,Female,Cleveland,asymptomatic,180.0,325.0,0.0,normal,154.0,1.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+203,57,Male,Cleveland,non-anginal,150.0,126.0,1.0,normal,173.0,0.0,0.2,upsloping,1.0,reversable defect,0,0,No heart disease,55–64
+204,64,Female,Cleveland,non-anginal,140.0,313.0,0.0,normal,133.0,0.0,0.2,upsloping,0.0,reversable defect,0,0,No heart disease,55–64
+205,43,Male,Cleveland,asymptomatic,110.0,211.0,0.0,normal,161.0,0.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,<45
+206,45,Male,Cleveland,asymptomatic,142.0,309.0,0.0,lv hypertrophy,147.0,1.0,0.0,flat,3.0,reversable defect,3,1,Heart disease,45–54
+207,58,Male,Cleveland,asymptomatic,128.0,259.0,0.0,lv hypertrophy,130.0,1.0,3.0,flat,2.0,reversable defect,3,1,Heart disease,55–64
+208,50,Male,Cleveland,asymptomatic,144.0,200.0,0.0,lv hypertrophy,126.0,1.0,0.9,flat,0.0,reversable defect,3,1,Heart disease,45–54
+209,55,Male,Cleveland,atypical angina,130.0,262.0,0.0,normal,155.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+210,62,Female,Cleveland,asymptomatic,150.0,244.0,0.0,normal,154.0,1.0,1.4,flat,0.0,normal,1,1,Heart disease,55–64
+211,37,Female,Cleveland,non-anginal,120.0,215.0,0.0,normal,170.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+212,38,Male,Cleveland,typical angina,120.0,231.0,0.0,normal,182.0,1.0,3.8,flat,0.0,reversable defect,4,1,Heart disease,<45
+213,41,Male,Cleveland,non-anginal,130.0,214.0,0.0,lv hypertrophy,168.0,0.0,2.0,flat,0.0,normal,0,0,No heart disease,<45
+214,66,Female,Cleveland,asymptomatic,178.0,228.0,1.0,normal,165.0,1.0,1.0,flat,2.0,reversable defect,3,1,Heart disease,65+
+215,52,Male,Cleveland,asymptomatic,112.0,230.0,0.0,normal,160.0,0.0,0.0,upsloping,1.0,normal,1,1,Heart disease,45–54
+216,56,Male,Cleveland,typical angina,120.0,193.0,0.0,lv hypertrophy,162.0,0.0,1.9,flat,0.0,reversable defect,0,0,No heart disease,55–64
+217,46,Female,Cleveland,atypical angina,105.0,204.0,0.0,normal,172.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+218,46,Female,Cleveland,asymptomatic,138.0,243.0,0.0,lv hypertrophy,152.0,1.0,0.0,flat,0.0,normal,0,0,No heart disease,45–54
+219,64,Female,Cleveland,asymptomatic,130.0,303.0,0.0,normal,122.0,0.0,2.0,flat,2.0,normal,0,0,No heart disease,55–64
+220,59,Male,Cleveland,asymptomatic,138.0,271.0,0.0,lv hypertrophy,182.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+221,41,Female,Cleveland,non-anginal,112.0,268.0,0.0,lv hypertrophy,172.0,1.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+222,54,Female,Cleveland,non-anginal,108.0,267.0,0.0,lv hypertrophy,167.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+223,39,Female,Cleveland,non-anginal,94.0,199.0,0.0,normal,179.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+224,53,Male,Cleveland,asymptomatic,123.0,282.0,0.0,normal,95.0,1.0,2.0,flat,2.0,reversable defect,3,1,Heart disease,45–54
+225,63,Female,Cleveland,asymptomatic,108.0,269.0,0.0,normal,169.0,1.0,1.8,flat,2.0,normal,1,1,Heart disease,55–64
+226,34,Female,Cleveland,atypical angina,118.0,210.0,0.0,normal,192.0,0.0,0.7,upsloping,0.0,normal,0,0,No heart disease,<45
+227,47,Male,Cleveland,asymptomatic,112.0,204.0,0.0,normal,143.0,0.0,0.1,upsloping,0.0,normal,0,0,No heart disease,45–54
+228,67,Female,Cleveland,non-anginal,152.0,277.0,0.0,normal,172.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,65+
+229,54,Male,Cleveland,asymptomatic,110.0,206.0,0.0,lv hypertrophy,108.0,1.0,0.0,flat,1.0,normal,3,1,Heart disease,45–54
+230,66,Male,Cleveland,asymptomatic,112.0,212.0,0.0,lv hypertrophy,132.0,1.0,0.1,upsloping,1.0,normal,2,1,Heart disease,65+
+231,52,Female,Cleveland,non-anginal,136.0,196.0,0.0,lv hypertrophy,169.0,0.0,0.1,flat,0.0,normal,0,0,No heart disease,45–54
+232,55,Female,Cleveland,asymptomatic,180.0,327.0,0.0,st-t abnormality,117.0,1.0,3.4,flat,0.0,normal,2,1,Heart disease,55–64
+233,49,Male,Cleveland,non-anginal,118.0,149.0,0.0,lv hypertrophy,126.0,0.0,0.8,upsloping,3.0,normal,1,1,Heart disease,45–54
+234,74,Female,Cleveland,atypical angina,120.0,269.0,0.0,lv hypertrophy,121.0,1.0,0.2,upsloping,1.0,normal,0,0,No heart disease,65+
+235,54,Female,Cleveland,non-anginal,160.0,201.0,0.0,normal,163.0,0.0,0.0,upsloping,1.0,normal,0,0,No heart disease,45–54
+236,54,Male,Cleveland,asymptomatic,122.0,286.0,0.0,lv hypertrophy,116.0,1.0,3.2,flat,2.0,normal,3,1,Heart disease,45–54
+237,56,Male,Cleveland,asymptomatic,130.0,283.0,1.0,lv hypertrophy,103.0,1.0,1.6,downsloping,0.0,reversable defect,2,1,Heart disease,55–64
+238,46,Male,Cleveland,asymptomatic,120.0,249.0,0.0,lv hypertrophy,144.0,0.0,0.8,upsloping,0.0,reversable defect,1,1,Heart disease,45–54
+239,49,Female,Cleveland,atypical angina,134.0,271.0,0.0,normal,162.0,0.0,0.0,flat,0.0,normal,0,0,No heart disease,45–54
+240,42,Male,Cleveland,atypical angina,120.0,295.0,0.0,normal,162.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+241,41,Male,Cleveland,atypical angina,110.0,235.0,0.0,normal,153.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+242,41,Female,Cleveland,atypical angina,126.0,306.0,0.0,normal,163.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+243,49,Female,Cleveland,asymptomatic,130.0,269.0,0.0,normal,163.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+244,61,Male,Cleveland,typical angina,134.0,234.0,0.0,normal,145.0,0.0,2.6,flat,2.0,normal,2,1,Heart disease,55–64
+245,60,Female,Cleveland,non-anginal,120.0,178.0,1.0,normal,96.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+246,67,Male,Cleveland,asymptomatic,120.0,237.0,0.0,normal,71.0,0.0,1.0,flat,0.0,normal,2,1,Heart disease,65+
+247,58,Male,Cleveland,asymptomatic,100.0,234.0,0.0,normal,156.0,0.0,0.1,upsloping,1.0,reversable defect,2,1,Heart disease,55–64
+248,47,Male,Cleveland,asymptomatic,110.0,275.0,0.0,lv hypertrophy,118.0,1.0,1.0,flat,1.0,normal,1,1,Heart disease,45–54
+249,52,Male,Cleveland,asymptomatic,125.0,212.0,0.0,normal,168.0,0.0,1.0,upsloping,2.0,reversable defect,3,1,Heart disease,45–54
+250,62,Male,Cleveland,atypical angina,128.0,208.0,1.0,lv hypertrophy,140.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,55–64
+251,57,Male,Cleveland,asymptomatic,110.0,201.0,0.0,normal,126.0,1.0,1.5,flat,0.0,fixed defect,0,0,No heart disease,55–64
+252,58,Male,Cleveland,asymptomatic,146.0,218.0,0.0,normal,105.0,0.0,2.0,flat,1.0,reversable defect,1,1,Heart disease,55–64
+253,64,Male,Cleveland,asymptomatic,128.0,263.0,0.0,normal,105.0,1.0,0.2,flat,1.0,reversable defect,0,0,No heart disease,55–64
+254,51,Female,Cleveland,non-anginal,120.0,295.0,0.0,lv hypertrophy,157.0,0.0,0.6,upsloping,0.0,normal,0,0,No heart disease,45–54
+255,43,Male,Cleveland,asymptomatic,115.0,303.0,0.0,normal,181.0,0.0,1.2,flat,0.0,normal,0,0,No heart disease,<45
+256,42,Female,Cleveland,non-anginal,120.0,209.0,0.0,normal,173.0,0.0,0.0,flat,0.0,normal,0,0,No heart disease,<45
+257,67,Female,Cleveland,asymptomatic,106.0,223.0,0.0,normal,142.0,0.0,0.3,upsloping,2.0,normal,0,0,No heart disease,65+
+258,76,Female,Cleveland,non-anginal,140.0,197.0,0.0,st-t abnormality,116.0,0.0,1.1,flat,0.0,normal,0,0,No heart disease,65+
+259,70,Male,Cleveland,atypical angina,156.0,245.0,0.0,lv hypertrophy,143.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,65+
+260,57,Male,Cleveland,atypical angina,124.0,261.0,0.0,normal,141.0,0.0,0.3,upsloping,0.0,reversable defect,1,1,Heart disease,55–64
+261,44,Female,Cleveland,non-anginal,118.0,242.0,0.0,normal,149.0,0.0,0.3,flat,1.0,normal,0,0,No heart disease,<45
+262,58,Female,Cleveland,atypical angina,136.0,319.0,1.0,lv hypertrophy,152.0,0.0,0.0,upsloping,2.0,normal,3,1,Heart disease,55–64
+263,60,Female,Cleveland,typical angina,150.0,240.0,0.0,normal,171.0,0.0,0.9,upsloping,0.0,normal,0,0,No heart disease,55–64
+264,44,Male,Cleveland,non-anginal,120.0,226.0,0.0,normal,169.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+265,61,Male,Cleveland,asymptomatic,138.0,166.0,0.0,lv hypertrophy,125.0,1.0,3.6,flat,1.0,normal,4,1,Heart disease,55–64
+266,42,Male,Cleveland,asymptomatic,136.0,315.0,0.0,normal,125.0,1.0,1.8,flat,0.0,fixed defect,2,1,Heart disease,<45
+267,52,Male,Cleveland,asymptomatic,128.0,204.0,1.0,normal,156.0,1.0,1.0,flat,0.0,,2,1,Heart disease,45–54
+268,59,Male,Cleveland,non-anginal,126.0,218.0,1.0,normal,134.0,0.0,2.2,flat,1.0,fixed defect,2,1,Heart disease,55–64
+269,40,Male,Cleveland,asymptomatic,152.0,223.0,0.0,normal,181.0,0.0,0.0,upsloping,0.0,reversable defect,1,1,Heart disease,<45
+270,42,Male,Cleveland,non-anginal,130.0,180.0,0.0,normal,150.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+271,61,Male,Cleveland,asymptomatic,140.0,207.0,0.0,lv hypertrophy,138.0,1.0,1.9,upsloping,1.0,reversable defect,1,1,Heart disease,55–64
+272,66,Male,Cleveland,asymptomatic,160.0,228.0,0.0,lv hypertrophy,138.0,0.0,2.3,upsloping,0.0,fixed defect,0,0,No heart disease,65+
+273,46,Male,Cleveland,asymptomatic,140.0,311.0,0.0,normal,120.0,1.0,1.8,flat,2.0,reversable defect,2,1,Heart disease,45–54
+274,71,Female,Cleveland,asymptomatic,112.0,149.0,0.0,normal,125.0,0.0,1.6,flat,0.0,normal,0,0,No heart disease,65+
+275,59,Male,Cleveland,typical angina,134.0,204.0,0.0,normal,162.0,0.0,0.8,upsloping,2.0,normal,1,1,Heart disease,55–64
+276,64,Male,Cleveland,typical angina,170.0,227.0,0.0,lv hypertrophy,155.0,0.0,0.6,flat,0.0,reversable defect,0,0,No heart disease,55–64
+277,66,Female,Cleveland,non-anginal,146.0,278.0,0.0,lv hypertrophy,152.0,0.0,0.0,flat,1.0,normal,0,0,No heart disease,65+
+278,39,Female,Cleveland,non-anginal,138.0,220.0,0.0,normal,152.0,0.0,0.0,flat,0.0,normal,0,0,No heart disease,<45
+279,57,Male,Cleveland,atypical angina,154.0,232.0,0.0,lv hypertrophy,164.0,0.0,0.0,upsloping,1.0,normal,1,1,Heart disease,55–64
+280,58,Female,Cleveland,asymptomatic,130.0,197.0,0.0,normal,131.0,0.0,0.6,flat,0.0,normal,0,0,No heart disease,55–64
+281,57,Male,Cleveland,asymptomatic,110.0,335.0,0.0,normal,143.0,1.0,3.0,flat,1.0,reversable defect,2,1,Heart disease,55–64
+282,47,Male,Cleveland,non-anginal,130.0,253.0,0.0,normal,179.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,45–54
+283,55,Female,Cleveland,asymptomatic,128.0,205.0,0.0,st-t abnormality,130.0,1.0,2.0,flat,1.0,reversable defect,3,1,Heart disease,55–64
+284,35,Male,Cleveland,atypical angina,122.0,192.0,0.0,normal,174.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+285,61,Male,Cleveland,asymptomatic,148.0,203.0,0.0,normal,161.0,0.0,0.0,upsloping,1.0,reversable defect,2,1,Heart disease,55–64
+286,58,Male,Cleveland,asymptomatic,114.0,318.0,0.0,st-t abnormality,140.0,0.0,4.4,downsloping,3.0,fixed defect,4,1,Heart disease,55–64
+287,58,Female,Cleveland,asymptomatic,170.0,225.0,1.0,lv hypertrophy,146.0,1.0,2.8,flat,2.0,fixed defect,2,1,Heart disease,55–64
+288,58,Male,Cleveland,atypical angina,125.0,220.0,0.0,normal,144.0,0.0,0.4,flat,,reversable defect,0,0,No heart disease,55–64
+289,56,Male,Cleveland,atypical angina,130.0,221.0,0.0,lv hypertrophy,163.0,0.0,0.0,upsloping,0.0,reversable defect,0,0,No heart disease,55–64
+290,56,Male,Cleveland,atypical angina,120.0,240.0,0.0,normal,169.0,0.0,0.0,downsloping,0.0,normal,0,0,No heart disease,55–64
+291,67,Male,Cleveland,non-anginal,152.0,212.0,0.0,lv hypertrophy,150.0,0.0,0.8,flat,0.0,reversable defect,1,1,Heart disease,65+
+292,55,Female,Cleveland,atypical angina,132.0,342.0,0.0,normal,166.0,0.0,1.2,upsloping,0.0,normal,0,0,No heart disease,55–64
+293,44,Male,Cleveland,asymptomatic,120.0,169.0,0.0,normal,144.0,1.0,2.8,downsloping,0.0,fixed defect,2,1,Heart disease,<45
+294,63,Male,Cleveland,asymptomatic,140.0,187.0,0.0,lv hypertrophy,144.0,1.0,4.0,upsloping,2.0,reversable defect,2,1,Heart disease,55–64
+295,63,Female,Cleveland,asymptomatic,124.0,197.0,0.0,normal,136.0,1.0,0.0,flat,0.0,normal,1,1,Heart disease,55–64
+296,41,Male,Cleveland,atypical angina,120.0,157.0,0.0,normal,182.0,0.0,0.0,upsloping,0.0,normal,0,0,No heart disease,<45
+297,59,Male,Cleveland,asymptomatic,164.0,176.0,1.0,lv hypertrophy,90.0,0.0,1.0,flat,2.0,fixed defect,3,1,Heart disease,55–64
+298,57,Female,Cleveland,asymptomatic,140.0,241.0,0.0,normal,123.0,1.0,0.2,flat,0.0,reversable defect,1,1,Heart disease,55–64
+299,45,Male,Cleveland,typical angina,110.0,264.0,0.0,normal,132.0,0.0,1.2,flat,0.0,reversable defect,1,1,Heart disease,45–54
+300,68,Male,Cleveland,asymptomatic,144.0,193.0,1.0,normal,141.0,0.0,3.4,flat,2.0,reversable defect,2,1,Heart disease,65+
+301,57,Male,Cleveland,asymptomatic,130.0,131.0,0.0,normal,115.0,1.0,1.2,flat,1.0,reversable defect,3,1,Heart disease,55–64
+302,57,Female,Cleveland,atypical angina,130.0,236.0,0.0,lv hypertrophy,174.0,0.0,0.0,flat,1.0,normal,1,1,Heart disease,55–64
+303,38,Male,Cleveland,non-anginal,138.0,175.0,0.0,normal,173.0,0.0,0.0,upsloping,,normal,0,0,No heart disease,<45
+304,28,Male,Cleveland,atypical angina,130.0,132.0,0.0,lv hypertrophy,185.0,0.0,0.0,,,,0,0,No heart disease,<45
+305,29,Male,Hungary,atypical angina,120.0,243.0,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,<45
+306,29,Male,Hungary,atypical angina,140.0,,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,<45
+307,30,Female,Hungary,typical angina,170.0,237.0,0.0,st-t abnormality,170.0,0.0,0.0,,,fixed defect,0,0,No heart disease,<45
+308,31,Female,Hungary,atypical angina,100.0,219.0,0.0,st-t abnormality,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+309,32,Female,Hungary,atypical angina,105.0,198.0,0.0,normal,165.0,0.0,0.0,,,,0,0,No heart disease,<45
+310,32,Male,Hungary,atypical angina,110.0,225.0,0.0,normal,184.0,0.0,0.0,,,,0,0,No heart disease,<45
+311,32,Male,Hungary,atypical angina,125.0,254.0,0.0,normal,155.0,0.0,0.0,,,,0,0,No heart disease,<45
+312,33,Male,Hungary,non-anginal,120.0,298.0,0.0,normal,185.0,0.0,0.0,,,,0,0,No heart disease,<45
+313,34,Female,Hungary,atypical angina,130.0,161.0,0.0,normal,190.0,0.0,0.0,,,,0,0,No heart disease,<45
+314,34,Male,Hungary,atypical angina,150.0,214.0,0.0,st-t abnormality,168.0,0.0,0.0,,,,0,0,No heart disease,<45
+315,34,Male,Hungary,atypical angina,98.0,220.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+316,35,Female,Hungary,typical angina,120.0,160.0,0.0,st-t abnormality,185.0,0.0,0.0,,,,0,0,No heart disease,<45
+317,35,Female,Hungary,asymptomatic,140.0,167.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+318,35,Male,Hungary,atypical angina,120.0,308.0,0.0,lv hypertrophy,180.0,0.0,0.0,,,,0,0,No heart disease,<45
+319,35,Male,Hungary,atypical angina,150.0,264.0,0.0,normal,168.0,0.0,0.0,,,,0,0,No heart disease,<45
+320,36,Male,Hungary,atypical angina,120.0,166.0,0.0,normal,180.0,0.0,0.0,,,,0,0,No heart disease,<45
+321,36,Male,Hungary,non-anginal,112.0,340.0,0.0,normal,184.0,0.0,1.0,flat,,normal,0,0,No heart disease,<45
+322,36,Male,Hungary,non-anginal,130.0,209.0,0.0,normal,178.0,0.0,0.0,,,,0,0,No heart disease,<45
+323,36,Male,Hungary,non-anginal,150.0,160.0,0.0,normal,172.0,0.0,0.0,,,,0,0,No heart disease,<45
+324,37,Female,Hungary,atypical angina,120.0,260.0,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,<45
+325,37,Female,Hungary,non-anginal,130.0,211.0,0.0,normal,142.0,0.0,0.0,,,,0,0,No heart disease,<45
+326,37,Female,Hungary,asymptomatic,130.0,173.0,0.0,st-t abnormality,184.0,0.0,0.0,,,,0,0,No heart disease,<45
+327,37,Male,Hungary,atypical angina,130.0,283.0,0.0,st-t abnormality,98.0,0.0,0.0,,,,0,0,No heart disease,<45
+328,37,Male,Hungary,non-anginal,130.0,194.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+329,37,Male,Hungary,asymptomatic,120.0,223.0,0.0,normal,168.0,0.0,0.0,,,normal,0,0,No heart disease,<45
+330,37,Male,Hungary,asymptomatic,130.0,315.0,0.0,normal,158.0,0.0,0.0,,,,0,0,No heart disease,<45
+331,38,Female,Hungary,atypical angina,120.0,275.0,,normal,129.0,0.0,0.0,,,,0,0,No heart disease,<45
+332,38,Male,Hungary,atypical angina,140.0,297.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+333,38,Male,Hungary,non-anginal,145.0,292.0,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,<45
+334,39,Female,Hungary,non-anginal,110.0,182.0,0.0,st-t abnormality,180.0,0.0,0.0,,,,0,0,No heart disease,<45
+335,39,Male,Hungary,atypical angina,120.0,,0.0,st-t abnormality,146.0,0.0,2.0,upsloping,,,0,0,No heart disease,<45
+336,39,Male,Hungary,atypical angina,120.0,200.0,0.0,normal,160.0,1.0,1.0,flat,,,0,0,No heart disease,<45
+337,39,Male,Hungary,atypical angina,120.0,204.0,0.0,normal,145.0,0.0,0.0,,,,0,0,No heart disease,<45
+338,39,Male,Hungary,atypical angina,130.0,,0.0,normal,120.0,0.0,0.0,,,,0,0,No heart disease,<45
+339,39,Male,Hungary,atypical angina,190.0,241.0,0.0,normal,106.0,0.0,0.0,,,,0,0,No heart disease,<45
+340,39,Male,Hungary,non-anginal,120.0,339.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,<45
+341,39,Male,Hungary,non-anginal,160.0,147.0,1.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,<45
+342,39,Male,Hungary,asymptomatic,110.0,273.0,0.0,normal,132.0,0.0,0.0,,,,0,0,No heart disease,<45
+343,39,Male,Hungary,asymptomatic,130.0,307.0,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,<45
+344,40,Male,Hungary,atypical angina,130.0,275.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+345,40,Male,Hungary,atypical angina,140.0,289.0,0.0,normal,172.0,0.0,0.0,,,,0,0,No heart disease,<45
+346,40,Male,Hungary,non-anginal,130.0,215.0,0.0,normal,138.0,0.0,0.0,,,,0,0,No heart disease,<45
+347,40,Male,Hungary,non-anginal,130.0,281.0,0.0,normal,167.0,0.0,0.0,,,,0,0,No heart disease,<45
+348,40,Male,Hungary,non-anginal,140.0,,0.0,normal,188.0,0.0,0.0,,,,0,0,No heart disease,<45
+349,41,Female,Hungary,atypical angina,110.0,250.0,0.0,st-t abnormality,142.0,0.0,0.0,,,,0,0,No heart disease,<45
+350,41,Female,Hungary,atypical angina,125.0,184.0,0.0,normal,180.0,0.0,0.0,,,,0,0,No heart disease,<45
+351,41,Female,Hungary,atypical angina,130.0,245.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+352,41,Male,Hungary,atypical angina,120.0,291.0,0.0,st-t abnormality,160.0,0.0,0.0,,,,0,0,No heart disease,<45
+353,41,Male,Hungary,atypical angina,120.0,295.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,<45
+354,41,Male,Hungary,atypical angina,125.0,269.0,0.0,normal,144.0,0.0,0.0,,,,0,0,No heart disease,<45
+355,41,Male,Hungary,asymptomatic,112.0,250.0,0.0,normal,142.0,0.0,0.0,,,,0,0,No heart disease,<45
+356,42,Female,Hungary,non-anginal,115.0,211.0,0.0,st-t abnormality,137.0,0.0,0.0,,,,0,0,No heart disease,<45
+357,42,Male,Hungary,atypical angina,120.0,196.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,<45
+358,42,Male,Hungary,atypical angina,120.0,198.0,0.0,normal,155.0,0.0,0.0,,,,0,0,No heart disease,<45
+359,42,Male,Hungary,atypical angina,150.0,268.0,0.0,normal,136.0,0.0,0.0,,,,0,0,No heart disease,<45
+360,42,Male,Hungary,non-anginal,120.0,228.0,0.0,normal,152.0,1.0,1.5,flat,,,0,0,No heart disease,<45
+361,42,Male,Hungary,non-anginal,160.0,147.0,0.0,normal,146.0,0.0,0.0,,,,0,0,No heart disease,<45
+362,42,Male,Hungary,asymptomatic,140.0,358.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,<45
+363,43,Female,Hungary,typical angina,100.0,223.0,0.0,normal,142.0,0.0,0.0,,,,0,0,No heart disease,<45
+364,43,Female,Hungary,atypical angina,120.0,201.0,0.0,normal,165.0,0.0,0.0,,,,0,0,No heart disease,<45
+365,43,Female,Hungary,atypical angina,120.0,215.0,0.0,st-t abnormality,175.0,0.0,0.0,,,,0,0,No heart disease,<45
+366,43,Female,Hungary,atypical angina,120.0,249.0,0.0,st-t abnormality,176.0,0.0,0.0,,,,0,0,No heart disease,<45
+367,43,Female,Hungary,atypical angina,120.0,266.0,0.0,normal,118.0,0.0,0.0,,,,0,0,No heart disease,<45
+368,43,Female,Hungary,atypical angina,150.0,186.0,0.0,normal,154.0,0.0,0.0,,,,0,0,No heart disease,<45
+369,43,Female,Hungary,non-anginal,150.0,,0.0,normal,175.0,0.0,0.0,,,normal,0,0,No heart disease,<45
+370,43,Male,Hungary,atypical angina,142.0,207.0,0.0,normal,138.0,0.0,0.0,,,,0,0,No heart disease,<45
+371,44,Female,Hungary,asymptomatic,120.0,218.0,0.0,st-t abnormality,115.0,0.0,0.0,,,,0,0,No heart disease,<45
+372,44,Male,Hungary,atypical angina,120.0,184.0,0.0,normal,142.0,0.0,1.0,flat,,,0,0,No heart disease,<45
+373,44,Male,Hungary,atypical angina,130.0,215.0,0.0,normal,135.0,0.0,0.0,,,,0,0,No heart disease,<45
+374,44,Male,Hungary,asymptomatic,150.0,412.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,<45
+375,45,Female,Hungary,atypical angina,130.0,237.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,45–54
+376,45,Female,Hungary,atypical angina,180.0,,0.0,normal,180.0,0.0,0.0,,,,0,0,No heart disease,45–54
+377,45,Female,Hungary,asymptomatic,132.0,297.0,0.0,normal,144.0,0.0,0.0,,,,0,0,No heart disease,45–54
+378,45,Male,Hungary,atypical angina,140.0,224.0,1.0,normal,122.0,0.0,0.0,,,,0,0,No heart disease,45–54
+379,45,Male,Hungary,non-anginal,135.0,,0.0,normal,110.0,0.0,0.0,,,,0,0,No heart disease,45–54
+380,45,Male,Hungary,asymptomatic,120.0,225.0,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,45–54
+381,45,Male,Hungary,asymptomatic,140.0,224.0,0.0,normal,144.0,0.0,0.0,,,,0,0,No heart disease,45–54
+382,46,Female,Hungary,asymptomatic,130.0,238.0,0.0,normal,90.0,0.0,0.0,,,,0,0,No heart disease,45–54
+383,46,Male,Hungary,atypical angina,140.0,275.0,0.0,normal,165.0,1.0,0.0,,,,0,0,No heart disease,45–54
+384,46,Male,Hungary,non-anginal,120.0,230.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,45–54
+385,46,Male,Hungary,non-anginal,150.0,163.0,,normal,116.0,0.0,0.0,,,,0,0,No heart disease,45–54
+386,46,Male,Hungary,asymptomatic,110.0,238.0,0.0,st-t abnormality,140.0,1.0,1.0,flat,,normal,0,0,No heart disease,45–54
+387,46,Male,Hungary,asymptomatic,110.0,240.0,0.0,st-t abnormality,140.0,0.0,0.0,,,normal,0,0,No heart disease,45–54
+388,46,Male,Hungary,asymptomatic,180.0,280.0,0.0,st-t abnormality,120.0,0.0,0.0,,,,0,0,No heart disease,45–54
+389,47,Female,Hungary,atypical angina,140.0,257.0,0.0,normal,135.0,0.0,1.0,upsloping,,,0,0,No heart disease,45–54
+390,47,Female,Hungary,non-anginal,130.0,,0.0,normal,145.0,0.0,2.0,flat,,,0,0,No heart disease,45–54
+391,47,Male,Hungary,typical angina,110.0,249.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,45–54
+392,47,Male,Hungary,atypical angina,160.0,263.0,0.0,normal,174.0,0.0,0.0,,,,0,0,No heart disease,45–54
+393,47,Male,Hungary,asymptomatic,140.0,276.0,1.0,normal,125.0,1.0,0.0,,,,0,0,No heart disease,45–54
+394,48,Female,Hungary,atypical angina,,308.0,0.0,st-t abnormality,,,2.0,upsloping,,,0,0,No heart disease,45–54
+395,48,Female,Hungary,atypical angina,120.0,,1.0,st-t abnormality,148.0,0.0,0.0,,,,0,0,No heart disease,45–54
+396,48,Female,Hungary,atypical angina,120.0,284.0,0.0,normal,120.0,0.0,0.0,,,,0,0,No heart disease,45–54
+397,48,Female,Hungary,non-anginal,120.0,195.0,0.0,normal,125.0,0.0,0.0,,,,0,0,No heart disease,45–54
+398,48,Female,Hungary,asymptomatic,108.0,163.0,0.0,normal,175.0,0.0,2.0,upsloping,,,0,0,No heart disease,45–54
+399,48,Female,Hungary,asymptomatic,120.0,254.0,0.0,st-t abnormality,110.0,0.0,0.0,,,,0,0,No heart disease,45–54
+400,48,Female,Hungary,asymptomatic,150.0,227.0,0.0,normal,130.0,1.0,1.0,flat,,,0,0,No heart disease,45–54
+401,48,Male,Hungary,atypical angina,100.0,,0.0,normal,100.0,0.0,0.0,,,,0,0,No heart disease,45–54
+402,48,Male,Hungary,atypical angina,130.0,245.0,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,45–54
+403,48,Male,Hungary,atypical angina,140.0,238.0,0.0,normal,118.0,0.0,0.0,,,,0,0,No heart disease,45–54
+404,48,Male,Hungary,non-anginal,110.0,211.0,0.0,normal,138.0,0.0,0.0,,,fixed defect,0,0,No heart disease,45–54
+405,49,Female,Hungary,atypical angina,110.0,,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,45–54
+406,49,Female,Hungary,atypical angina,110.0,,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,45–54
+407,49,Female,Hungary,atypical angina,124.0,201.0,0.0,normal,164.0,0.0,0.0,,,,0,0,No heart disease,45–54
+408,49,Female,Hungary,non-anginal,130.0,207.0,0.0,st-t abnormality,135.0,0.0,0.0,,,,0,0,No heart disease,45–54
+409,49,Male,Hungary,atypical angina,100.0,253.0,0.0,normal,174.0,0.0,0.0,,,,0,0,No heart disease,45–54
+410,49,Male,Hungary,non-anginal,140.0,187.0,0.0,normal,172.0,0.0,0.0,,,,0,0,No heart disease,45–54
+411,49,Male,Hungary,asymptomatic,120.0,297.0,,normal,132.0,0.0,1.0,flat,,,0,0,No heart disease,45–54
+412,49,Male,Hungary,asymptomatic,140.0,,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,45–54
+413,50,Female,Hungary,atypical angina,110.0,202.0,0.0,normal,145.0,0.0,0.0,,,,0,0,No heart disease,45–54
+414,50,Female,Hungary,asymptomatic,120.0,328.0,0.0,normal,110.0,1.0,1.0,flat,,,0,0,No heart disease,45–54
+415,50,Male,Hungary,atypical angina,120.0,168.0,0.0,normal,160.0,0.0,0.0,,0.0,,0,0,No heart disease,45–54
+416,50,Male,Hungary,atypical angina,140.0,216.0,0.0,normal,170.0,0.0,0.0,,,normal,0,0,No heart disease,45–54
+417,50,Male,Hungary,atypical angina,170.0,209.0,0.0,st-t abnormality,116.0,0.0,0.0,,,,0,0,No heart disease,45–54
+418,50,Male,Hungary,asymptomatic,140.0,129.0,0.0,normal,135.0,0.0,0.0,,,,0,0,No heart disease,45–54
+419,50,Male,Hungary,asymptomatic,150.0,215.0,0.0,normal,140.0,1.0,0.0,,,,0,0,No heart disease,45–54
+420,51,Female,Hungary,atypical angina,160.0,194.0,0.0,normal,170.0,0.0,0.0,,,,0,0,No heart disease,45–54
+421,51,Female,Hungary,non-anginal,110.0,190.0,0.0,normal,120.0,0.0,0.0,,,,0,0,No heart disease,45–54
+422,51,Female,Hungary,non-anginal,130.0,220.0,0.0,normal,160.0,1.0,2.0,upsloping,,,0,0,No heart disease,45–54
+423,51,Female,Hungary,non-anginal,150.0,200.0,0.0,normal,120.0,0.0,0.5,upsloping,,,0,0,No heart disease,45–54
+424,51,Male,Hungary,atypical angina,125.0,188.0,0.0,normal,145.0,0.0,0.0,,,,0,0,No heart disease,45–54
+425,51,Male,Hungary,atypical angina,130.0,224.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,45–54
+426,51,Male,Hungary,asymptomatic,130.0,179.0,0.0,normal,100.0,0.0,0.0,,,reversable defect,0,0,No heart disease,45–54
+427,52,Female,Hungary,atypical angina,120.0,210.0,0.0,normal,148.0,0.0,0.0,,,,0,0,No heart disease,45–54
+428,52,Female,Hungary,atypical angina,140.0,,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,45–54
+429,52,Female,Hungary,non-anginal,125.0,272.0,0.0,normal,139.0,0.0,0.0,,,,0,0,No heart disease,45–54
+430,52,Female,Hungary,asymptomatic,130.0,180.0,0.0,normal,140.0,1.0,1.5,flat,,,0,0,No heart disease,45–54
+431,52,Male,Hungary,atypical angina,120.0,284.0,0.0,normal,118.0,0.0,0.0,,,,0,0,No heart disease,45–54
+432,52,Male,Hungary,atypical angina,140.0,100.0,0.0,normal,138.0,1.0,0.0,,,,0,0,No heart disease,45–54
+433,52,Male,Hungary,atypical angina,160.0,196.0,0.0,normal,165.0,0.0,0.0,,,,0,0,No heart disease,45–54
+434,52,Male,Hungary,non-anginal,140.0,259.0,0.0,st-t abnormality,170.0,0.0,0.0,,,,0,0,No heart disease,45–54
+435,53,Female,Hungary,atypical angina,113.0,468.0,,normal,127.0,0.0,0.0,,,,0,0,No heart disease,45–54
+436,53,Female,Hungary,atypical angina,140.0,216.0,0.0,normal,142.0,1.0,2.0,flat,,,0,0,No heart disease,45–54
+437,53,Female,Hungary,non-anginal,120.0,274.0,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,45–54
+438,53,Male,Hungary,atypical angina,120.0,,0.0,normal,132.0,0.0,0.0,,,,0,0,No heart disease,45–54
+439,53,Male,Hungary,atypical angina,140.0,320.0,0.0,normal,162.0,0.0,0.0,,,,0,0,No heart disease,45–54
+440,53,Male,Hungary,non-anginal,120.0,195.0,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,45–54
+441,53,Male,Hungary,asymptomatic,124.0,260.0,0.0,st-t abnormality,112.0,1.0,3.0,flat,,,0,0,No heart disease,45–54
+442,53,Male,Hungary,asymptomatic,130.0,182.0,0.0,normal,148.0,0.0,0.0,,,,0,0,No heart disease,45–54
+443,53,Male,Hungary,asymptomatic,140.0,243.0,0.0,normal,155.0,0.0,0.0,,,,0,0,No heart disease,45–54
+444,54,Female,Hungary,atypical angina,120.0,221.0,0.0,normal,138.0,0.0,1.0,upsloping,,,0,0,No heart disease,45–54
+445,54,Female,Hungary,atypical angina,120.0,230.0,1.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,45–54
+446,54,Female,Hungary,atypical angina,120.0,273.0,0.0,normal,150.0,0.0,1.5,flat,,,0,0,No heart disease,45–54
+447,54,Female,Hungary,atypical angina,130.0,253.0,0.0,st-t abnormality,155.0,0.0,0.0,,,,0,0,No heart disease,45–54
+448,54,Female,Hungary,atypical angina,140.0,309.0,,st-t abnormality,140.0,0.0,0.0,,,,0,0,No heart disease,45–54
+449,54,Female,Hungary,atypical angina,150.0,230.0,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,45–54
+450,54,Female,Hungary,atypical angina,160.0,312.0,0.0,normal,130.0,0.0,0.0,,,,0,0,No heart disease,45–54
+451,54,Male,Hungary,typical angina,120.0,171.0,0.0,normal,137.0,0.0,2.0,upsloping,,,0,0,No heart disease,45–54
+452,54,Male,Hungary,atypical angina,110.0,208.0,0.0,normal,142.0,0.0,0.0,,,,0,0,No heart disease,45–54
+453,54,Male,Hungary,atypical angina,120.0,238.0,0.0,normal,154.0,0.0,0.0,,,,0,0,No heart disease,45–54
+454,54,Male,Hungary,atypical angina,120.0,246.0,0.0,normal,110.0,0.0,0.0,,,,0,0,No heart disease,45–54
+455,54,Male,Hungary,atypical angina,160.0,195.0,0.0,st-t abnormality,130.0,0.0,1.0,upsloping,,,0,0,No heart disease,45–54
+456,54,Male,Hungary,atypical angina,160.0,305.0,0.0,normal,175.0,0.0,0.0,,,,0,0,No heart disease,45–54
+457,54,Male,Hungary,non-anginal,120.0,217.0,0.0,normal,137.0,0.0,0.0,,,,0,0,No heart disease,45–54
+458,54,Male,Hungary,non-anginal,150.0,,0.0,normal,122.0,0.0,0.0,,,,0,0,No heart disease,45–54
+459,54,Male,Hungary,asymptomatic,150.0,365.0,0.0,st-t abnormality,134.0,0.0,1.0,upsloping,,,0,0,No heart disease,45–54
+460,55,Female,Hungary,atypical angina,110.0,344.0,0.0,st-t abnormality,160.0,0.0,0.0,,,,0,0,No heart disease,55–64
+461,55,Female,Hungary,atypical angina,122.0,320.0,0.0,normal,155.0,0.0,0.0,,,,0,0,No heart disease,55–64
+462,55,Female,Hungary,atypical angina,130.0,394.0,0.0,lv hypertrophy,150.0,0.0,0.0,,,,0,0,No heart disease,55–64
+463,55,Male,Hungary,atypical angina,120.0,256.0,1.0,normal,137.0,0.0,0.0,,,reversable defect,0,0,No heart disease,55–64
+464,55,Male,Hungary,atypical angina,140.0,196.0,0.0,normal,150.0,0.0,0.0,,,reversable defect,0,0,No heart disease,55–64
+465,55,Male,Hungary,atypical angina,145.0,326.0,0.0,normal,155.0,0.0,0.0,,,,0,0,No heart disease,55–64
+466,55,Male,Hungary,non-anginal,110.0,277.0,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,55–64
+467,55,Male,Hungary,non-anginal,120.0,220.0,0.0,lv hypertrophy,134.0,0.0,0.0,,,,0,0,No heart disease,55–64
+468,55,Male,Hungary,asymptomatic,120.0,270.0,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,55–64
+469,55,Male,Hungary,asymptomatic,140.0,229.0,0.0,normal,110.0,1.0,0.5,flat,,,0,0,No heart disease,55–64
+470,56,Female,Hungary,non-anginal,130.0,219.0,,st-t abnormality,164.0,0.0,0.0,,,reversable defect,0,0,No heart disease,55–64
+471,56,Male,Hungary,atypical angina,130.0,184.0,0.0,normal,100.0,0.0,0.0,,,,0,0,No heart disease,55–64
+472,56,Male,Hungary,non-anginal,130.0,,0.0,normal,114.0,0.0,0.0,,,,0,0,No heart disease,55–64
+473,56,Male,Hungary,non-anginal,130.0,276.0,0.0,normal,128.0,1.0,1.0,upsloping,,fixed defect,0,0,No heart disease,55–64
+474,56,Male,Hungary,asymptomatic,120.0,85.0,0.0,normal,140.0,0.0,0.0,,,,0,0,No heart disease,55–64
+475,57,Female,Hungary,typical angina,130.0,308.0,0.0,normal,98.0,0.0,1.0,flat,,,0,0,No heart disease,55–64
+476,57,Female,Hungary,asymptomatic,180.0,347.0,0.0,st-t abnormality,126.0,1.0,0.8,flat,,,0,0,No heart disease,55–64
+477,57,Male,Hungary,atypical angina,140.0,260.0,1.0,normal,140.0,0.0,0.0,,,fixed defect,0,0,No heart disease,55–64
+478,58,Male,Hungary,atypical angina,130.0,230.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,55–64
+479,58,Male,Hungary,atypical angina,130.0,251.0,0.0,normal,110.0,0.0,0.0,,,,0,0,No heart disease,55–64
+480,58,Male,Hungary,non-anginal,140.0,179.0,0.0,normal,160.0,0.0,0.0,,,,0,0,No heart disease,55–64
+481,58,Male,Hungary,asymptomatic,135.0,222.0,0.0,normal,100.0,0.0,0.0,,,,0,0,No heart disease,55–64
+482,59,Female,Hungary,atypical angina,130.0,188.0,0.0,normal,124.0,0.0,1.0,flat,,,0,0,No heart disease,55–64
+483,59,Male,Hungary,atypical angina,140.0,287.0,0.0,normal,150.0,0.0,0.0,,,,0,0,No heart disease,55–64
+484,59,Male,Hungary,non-anginal,130.0,318.0,0.0,normal,120.0,1.0,1.0,flat,,normal,0,0,No heart disease,55–64
+485,59,Male,Hungary,non-anginal,180.0,213.0,0.0,normal,100.0,0.0,0.0,,,,0,0,No heart disease,55–64
+486,59,Male,Hungary,asymptomatic,140.0,,0.0,normal,140.0,0.0,0.0,,0.0,,0,0,No heart disease,55–64
+487,60,Male,Hungary,non-anginal,120.0,246.0,0.0,lv hypertrophy,135.0,0.0,0.0,,,,0,0,No heart disease,55–64
+488,61,Female,Hungary,asymptomatic,130.0,294.0,0.0,st-t abnormality,120.0,1.0,1.0,flat,,,0,0,No heart disease,55–64
+489,61,Male,Hungary,asymptomatic,125.0,292.0,0.0,st-t abnormality,115.0,1.0,0.0,,,,0,0,No heart disease,55–64
+490,62,Female,Hungary,typical angina,160.0,193.0,0.0,normal,116.0,0.0,0.0,,,,0,0,No heart disease,55–64
+491,62,Male,Hungary,atypical angina,140.0,271.0,0.0,normal,152.0,0.0,1.0,upsloping,,,0,0,No heart disease,55–64
+492,31,Male,Hungary,asymptomatic,120.0,270.0,0.0,normal,153.0,1.0,1.5,flat,,,1,1,Heart disease,<45
+493,33,Female,Hungary,asymptomatic,100.0,246.0,0.0,normal,150.0,1.0,1.0,flat,,,1,1,Heart disease,<45
+494,34,Male,Hungary,typical angina,140.0,156.0,0.0,normal,180.0,0.0,0.0,,,,1,1,Heart disease,<45
+495,35,Male,Hungary,atypical angina,110.0,257.0,0.0,normal,140.0,0.0,0.0,,,,1,1,Heart disease,<45
+496,36,Male,Hungary,atypical angina,120.0,267.0,0.0,normal,160.0,0.0,3.0,flat,,,1,1,Heart disease,<45
+497,37,Male,Hungary,asymptomatic,140.0,207.0,0.0,normal,130.0,1.0,1.5,flat,,,1,1,Heart disease,<45
+498,38,Male,Hungary,asymptomatic,110.0,196.0,0.0,normal,166.0,0.0,0.0,,,,1,1,Heart disease,<45
+499,38,Male,Hungary,asymptomatic,120.0,282.0,0.0,normal,170.0,0.0,0.0,,,,1,1,Heart disease,<45
+500,38,Male,Hungary,asymptomatic,92.0,117.0,0.0,normal,134.0,1.0,2.5,flat,,,1,1,Heart disease,<45
+501,40,Male,Hungary,asymptomatic,120.0,466.0,,normal,152.0,1.0,1.0,flat,,fixed defect,1,1,Heart disease,<45
+502,41,Male,Hungary,asymptomatic,110.0,289.0,0.0,normal,170.0,0.0,0.0,,,fixed defect,1,1,Heart disease,<45
+503,41,Male,Hungary,asymptomatic,120.0,237.0,,normal,138.0,1.0,1.0,flat,,,1,1,Heart disease,<45
+504,43,Male,Hungary,asymptomatic,150.0,247.0,0.0,normal,130.0,1.0,2.0,flat,,,1,1,Heart disease,<45
+505,46,Male,Hungary,asymptomatic,110.0,202.0,0.0,normal,150.0,1.0,0.0,,,,1,1,Heart disease,45–54
+506,46,Male,Hungary,asymptomatic,118.0,186.0,0.0,normal,124.0,0.0,0.0,,,reversable defect,1,1,Heart disease,45–54
+507,46,Male,Hungary,asymptomatic,120.0,277.0,0.0,normal,125.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+508,47,Male,Hungary,non-anginal,140.0,193.0,0.0,normal,145.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+509,47,Male,Hungary,asymptomatic,150.0,226.0,0.0,normal,98.0,1.0,1.5,flat,0.0,reversable defect,1,1,Heart disease,45–54
+510,48,Male,Hungary,asymptomatic,106.0,263.0,1.0,normal,110.0,0.0,0.0,,,,1,1,Heart disease,45–54
+511,48,Male,Hungary,asymptomatic,120.0,260.0,0.0,normal,115.0,0.0,2.0,flat,,,1,1,Heart disease,45–54
+512,48,Male,Hungary,asymptomatic,160.0,268.0,0.0,normal,103.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+513,49,Female,Hungary,non-anginal,160.0,180.0,0.0,normal,156.0,0.0,1.0,flat,,,1,1,Heart disease,45–54
+514,49,Male,Hungary,non-anginal,115.0,265.0,0.0,normal,175.0,0.0,0.0,,,,1,1,Heart disease,45–54
+515,49,Male,Hungary,asymptomatic,130.0,206.0,0.0,normal,170.0,0.0,0.0,,,,1,1,Heart disease,45–54
+516,50,Female,Hungary,non-anginal,140.0,288.0,0.0,normal,140.0,1.0,0.0,,,reversable defect,1,1,Heart disease,45–54
+517,50,Male,Hungary,asymptomatic,145.0,264.0,0.0,normal,150.0,0.0,0.0,,,,1,1,Heart disease,45–54
+518,51,Female,Hungary,asymptomatic,160.0,303.0,0.0,normal,150.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+519,52,Male,Hungary,asymptomatic,130.0,225.0,0.0,normal,120.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+520,54,Male,Hungary,asymptomatic,125.0,216.0,0.0,normal,140.0,0.0,0.0,,,,1,1,Heart disease,45–54
+521,54,Male,Hungary,asymptomatic,125.0,224.0,0.0,normal,122.0,0.0,2.0,flat,,,1,1,Heart disease,45–54
+522,55,Male,Hungary,asymptomatic,140.0,201.0,0.0,normal,130.0,1.0,3.0,flat,,,1,1,Heart disease,55–64
+523,57,Male,Hungary,atypical angina,140.0,265.0,0.0,st-t abnormality,145.0,1.0,1.0,flat,,,1,1,Heart disease,55–64
+524,58,Male,Hungary,non-anginal,130.0,213.0,0.0,st-t abnormality,140.0,0.0,0.0,,,fixed defect,1,1,Heart disease,55–64
+525,59,Female,Hungary,asymptomatic,130.0,338.0,1.0,st-t abnormality,130.0,1.0,1.5,flat,,,1,1,Heart disease,55–64
+526,60,Male,Hungary,asymptomatic,100.0,248.0,0.0,normal,125.0,0.0,1.0,flat,,,1,1,Heart disease,55–64
+527,63,Male,Hungary,asymptomatic,150.0,223.0,0.0,normal,115.0,0.0,0.0,,,,1,1,Heart disease,55–64
+528,65,Male,Hungary,asymptomatic,140.0,306.0,1.0,normal,87.0,1.0,1.5,flat,,,1,1,Heart disease,65+
+529,32,Male,Hungary,asymptomatic,118.0,529.0,0.0,normal,130.0,0.0,0.0,,,,1,1,Heart disease,<45
+530,38,Male,Hungary,asymptomatic,110.0,,0.0,normal,150.0,1.0,1.0,flat,,,1,1,Heart disease,<45
+531,39,Male,Hungary,asymptomatic,110.0,280.0,0.0,normal,150.0,0.0,0.0,,,fixed defect,1,1,Heart disease,<45
+532,40,Female,Hungary,asymptomatic,150.0,392.0,0.0,normal,130.0,0.0,2.0,flat,,fixed defect,1,1,Heart disease,<45
+533,43,Male,Hungary,typical angina,120.0,291.0,0.0,st-t abnormality,155.0,0.0,0.0,,,,1,1,Heart disease,<45
+534,45,Male,Hungary,asymptomatic,130.0,219.0,0.0,st-t abnormality,130.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+535,46,Male,Hungary,asymptomatic,120.0,231.0,0.0,normal,115.0,1.0,0.0,,,,1,1,Heart disease,45–54
+536,46,Male,Hungary,asymptomatic,130.0,222.0,0.0,normal,112.0,0.0,0.0,,,,1,1,Heart disease,45–54
+537,48,Male,Hungary,asymptomatic,122.0,275.0,1.0,st-t abnormality,150.0,1.0,2.0,downsloping,,,1,1,Heart disease,45–54
+538,48,Male,Hungary,asymptomatic,160.0,193.0,0.0,normal,102.0,1.0,3.0,flat,,,1,1,Heart disease,45–54
+539,48,Male,Hungary,asymptomatic,160.0,329.0,0.0,normal,92.0,1.0,1.5,flat,,,1,1,Heart disease,45–54
+540,48,Male,Hungary,asymptomatic,160.0,355.0,0.0,normal,99.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+541,50,Male,Hungary,asymptomatic,130.0,233.0,0.0,normal,121.0,1.0,2.0,flat,,reversable defect,1,1,Heart disease,45–54
+542,52,Male,Hungary,asymptomatic,120.0,182.0,0.0,normal,150.0,0.0,0.0,,,,1,1,Heart disease,45–54
+543,52,Male,Hungary,asymptomatic,170.0,,0.0,normal,126.0,1.0,1.5,flat,,,1,1,Heart disease,45–54
+544,53,Male,Hungary,asymptomatic,120.0,246.0,0.0,normal,116.0,1.0,0.0,,,,1,1,Heart disease,45–54
+545,54,Male,Hungary,non-anginal,120.0,237.0,0.0,normal,150.0,1.0,1.5,,,reversable defect,1,1,Heart disease,45–54
+546,54,Male,Hungary,asymptomatic,130.0,242.0,0.0,normal,91.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+547,54,Male,Hungary,asymptomatic,130.0,603.0,1.0,normal,125.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+548,54,Male,Hungary,asymptomatic,140.0,,0.0,normal,118.0,1.0,0.0,,,,1,1,Heart disease,45–54
+549,54,Male,Hungary,asymptomatic,200.0,198.0,0.0,normal,142.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+550,55,Male,Hungary,asymptomatic,140.0,268.0,0.0,normal,128.0,1.0,1.5,flat,,,1,1,Heart disease,55–64
+551,56,Male,Hungary,asymptomatic,150.0,213.0,1.0,normal,125.0,1.0,1.0,flat,,,1,1,Heart disease,55–64
+552,57,Male,Hungary,asymptomatic,150.0,255.0,0.0,normal,92.0,1.0,3.0,flat,,,1,1,Heart disease,55–64
+553,58,Male,Hungary,non-anginal,160.0,211.0,1.0,st-t abnormality,92.0,0.0,0.0,,,,1,1,Heart disease,55–64
+554,58,Male,Hungary,asymptomatic,130.0,263.0,0.0,normal,140.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+555,41,Male,Hungary,asymptomatic,130.0,172.0,0.0,st-t abnormality,130.0,0.0,2.0,flat,,,1,1,Heart disease,<45
+556,43,Male,Hungary,asymptomatic,120.0,175.0,0.0,normal,120.0,1.0,1.0,flat,,reversable defect,1,1,Heart disease,<45
+557,44,Male,Hungary,atypical angina,150.0,288.0,0.0,normal,150.0,1.0,3.0,flat,,,1,1,Heart disease,<45
+558,44,Male,Hungary,asymptomatic,130.0,290.0,0.0,normal,100.0,1.0,2.0,flat,,,1,1,Heart disease,<45
+559,46,Male,Hungary,typical angina,140.0,272.0,1.0,normal,175.0,0.0,2.0,flat,,,1,1,Heart disease,45–54
+560,47,Female,Hungary,non-anginal,135.0,248.0,1.0,normal,170.0,0.0,0.0,,,,1,1,Heart disease,45–54
+561,48,Female,Hungary,asymptomatic,138.0,214.0,0.0,normal,108.0,1.0,1.5,flat,,,1,1,Heart disease,45–54
+562,49,Male,Hungary,asymptomatic,130.0,341.0,0.0,normal,120.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+563,49,Male,Hungary,asymptomatic,140.0,234.0,0.0,normal,140.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+564,51,Male,Hungary,non-anginal,135.0,160.0,0.0,normal,150.0,0.0,2.0,flat,,,1,1,Heart disease,45–54
+565,52,Male,Hungary,asymptomatic,112.0,342.0,0.0,st-t abnormality,96.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+566,52,Male,Hungary,asymptomatic,130.0,298.0,0.0,normal,110.0,1.0,1.0,flat,,,1,1,Heart disease,45–54
+567,52,Male,Hungary,asymptomatic,140.0,404.0,0.0,normal,124.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+568,52,Male,Hungary,asymptomatic,160.0,246.0,0.0,st-t abnormality,82.0,1.0,4.0,flat,,,1,1,Heart disease,45–54
+569,53,Male,Hungary,non-anginal,145.0,518.0,0.0,normal,130.0,0.0,0.0,,,,1,1,Heart disease,45–54
+570,53,Male,Hungary,asymptomatic,180.0,285.0,0.0,st-t abnormality,120.0,1.0,1.5,flat,,,1,1,Heart disease,45–54
+571,54,Male,Hungary,asymptomatic,140.0,216.0,0.0,normal,105.0,0.0,1.5,flat,,,1,1,Heart disease,45–54
+572,55,Male,Hungary,typical angina,140.0,295.0,0.0,,136.0,0.0,0.0,,,,1,1,Heart disease,55–64
+573,55,Male,Hungary,atypical angina,160.0,292.0,1.0,normal,143.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+574,55,Male,Hungary,asymptomatic,145.0,248.0,0.0,normal,96.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+575,56,Female,Hungary,atypical angina,120.0,279.0,0.0,normal,150.0,0.0,1.0,flat,,,1,1,Heart disease,55–64
+576,56,Male,Hungary,asymptomatic,150.0,230.0,0.0,st-t abnormality,124.0,1.0,1.5,flat,,,1,1,Heart disease,55–64
+577,56,Male,Hungary,asymptomatic,170.0,388.0,0.0,st-t abnormality,122.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+578,58,Male,Hungary,atypical angina,136.0,164.0,0.0,st-t abnormality,99.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+579,59,Male,Hungary,asymptomatic,130.0,,0.0,normal,125.0,0.0,0.0,,,,1,1,Heart disease,55–64
+580,59,Male,Hungary,asymptomatic,140.0,264.0,1.0,lv hypertrophy,119.0,1.0,0.0,,,,1,1,Heart disease,55–64
+581,65,Male,Hungary,asymptomatic,170.0,263.0,1.0,normal,112.0,1.0,2.0,flat,,,1,1,Heart disease,65+
+582,66,Male,Hungary,asymptomatic,140.0,,0.0,normal,94.0,1.0,1.0,flat,,,1,1,Heart disease,65+
+583,41,Male,Hungary,asymptomatic,120.0,336.0,0.0,normal,118.0,1.0,3.0,flat,,,1,1,Heart disease,<45
+584,43,Male,Hungary,asymptomatic,140.0,288.0,0.0,normal,135.0,1.0,2.0,flat,,,1,1,Heart disease,<45
+585,44,Male,Hungary,asymptomatic,135.0,491.0,0.0,normal,135.0,0.0,0.0,,,,1,1,Heart disease,<45
+586,47,Female,Hungary,asymptomatic,120.0,205.0,0.0,normal,98.0,1.0,2.0,flat,,fixed defect,1,1,Heart disease,45–54
+587,47,Male,Hungary,asymptomatic,160.0,291.0,0.0,st-t abnormality,158.0,1.0,3.0,flat,,,1,1,Heart disease,45–54
+588,49,Male,Hungary,asymptomatic,128.0,212.0,0.0,normal,96.0,1.0,0.0,,,,1,1,Heart disease,45–54
+589,49,Male,Hungary,asymptomatic,150.0,222.0,0.0,normal,122.0,0.0,2.0,flat,,,1,1,Heart disease,45–54
+590,50,Male,Hungary,asymptomatic,140.0,231.0,0.0,st-t abnormality,140.0,1.0,5.0,flat,,,1,1,Heart disease,45–54
+591,50,Male,Hungary,asymptomatic,140.0,341.0,0.0,st-t abnormality,125.0,1.0,2.5,flat,,,1,1,Heart disease,45–54
+592,52,Male,Hungary,asymptomatic,140.0,266.0,0.0,normal,134.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+593,52,Male,Hungary,asymptomatic,160.0,331.0,0.0,normal,94.0,1.0,2.5,,,,1,1,Heart disease,45–54
+594,54,Female,Hungary,non-anginal,130.0,294.0,0.0,st-t abnormality,100.0,1.0,0.0,flat,,,1,1,Heart disease,45–54
+595,56,Male,Hungary,asymptomatic,155.0,342.0,1.0,normal,150.0,1.0,3.0,flat,,,1,1,Heart disease,55–64
+596,58,Female,Hungary,atypical angina,180.0,393.0,0.0,normal,110.0,1.0,1.0,flat,,reversable defect,1,1,Heart disease,55–64
+597,65,Male,Hungary,asymptomatic,130.0,275.0,0.0,st-t abnormality,115.0,1.0,1.0,flat,,,1,1,Heart disease,65+
+598,32,Male,Switzerland,typical angina,95.0,,,normal,127.0,0.0,0.7,upsloping,,,1,1,Heart disease,<45
+599,34,Male,Switzerland,asymptomatic,115.0,,,,154.0,0.0,0.2,upsloping,,,1,1,Heart disease,<45
+600,35,Male,Switzerland,asymptomatic,,,,normal,130.0,1.0,,,,reversable defect,3,1,Heart disease,<45
+601,36,Male,Switzerland,asymptomatic,110.0,,,normal,125.0,1.0,1.0,flat,,fixed defect,1,1,Heart disease,<45
+602,38,Female,Switzerland,asymptomatic,105.0,,,normal,166.0,0.0,2.8,upsloping,,,2,1,Heart disease,<45
+603,38,Female,Switzerland,asymptomatic,110.0,,0.0,normal,156.0,0.0,0.0,flat,,normal,1,1,Heart disease,<45
+604,38,Male,Switzerland,non-anginal,100.0,,,normal,179.0,0.0,-1.1,upsloping,,,0,0,No heart disease,<45
+605,38,Male,Switzerland,non-anginal,115.0,,0.0,normal,128.0,1.0,0.0,flat,,reversable defect,1,1,Heart disease,<45
+606,38,Male,Switzerland,asymptomatic,135.0,,,normal,150.0,0.0,0.0,,,normal,2,1,Heart disease,<45
+607,38,Male,Switzerland,asymptomatic,150.0,,,normal,120.0,1.0,,,,normal,1,1,Heart disease,<45
+608,40,Male,Switzerland,asymptomatic,95.0,,,st-t abnormality,144.0,0.0,0.0,upsloping,,,2,1,Heart disease,<45
+609,41,Male,Switzerland,asymptomatic,125.0,,,normal,176.0,0.0,1.6,upsloping,,,2,1,Heart disease,<45
+610,42,Male,Switzerland,asymptomatic,105.0,,,normal,128.0,1.0,-1.5,downsloping,,,1,1,Heart disease,<45
+611,42,Male,Switzerland,asymptomatic,145.0,,0.0,normal,99.0,1.0,0.0,flat,,,2,1,Heart disease,<45
+612,43,Male,Switzerland,asymptomatic,100.0,,,normal,122.0,0.0,1.5,downsloping,,,3,1,Heart disease,<45
+613,43,Male,Switzerland,asymptomatic,115.0,,0.0,normal,145.0,1.0,2.0,flat,,reversable defect,4,1,Heart disease,<45
+614,43,Male,Switzerland,asymptomatic,140.0,,0.0,st-t abnormality,140.0,1.0,0.5,upsloping,,reversable defect,2,1,Heart disease,<45
+615,45,Male,Switzerland,non-anginal,110.0,,,normal,138.0,0.0,-0.1,upsloping,,,0,0,No heart disease,45–54
+616,46,Male,Switzerland,asymptomatic,100.0,,,st-t abnormality,133.0,0.0,-2.6,flat,,,1,1,Heart disease,45–54
+617,46,Male,Switzerland,asymptomatic,115.0,,0.0,normal,113.0,1.0,1.5,flat,,reversable defect,1,1,Heart disease,45–54
+618,47,Male,Switzerland,non-anginal,110.0,,,normal,120.0,1.0,0.0,,,normal,1,1,Heart disease,45–54
+619,47,Male,Switzerland,non-anginal,155.0,,0.0,normal,118.0,1.0,1.0,flat,,normal,3,1,Heart disease,45–54
+620,47,Male,Switzerland,asymptomatic,110.0,,,st-t abnormality,149.0,0.0,2.1,upsloping,,,2,1,Heart disease,45–54
+621,47,Male,Switzerland,asymptomatic,160.0,,0.0,normal,124.0,1.0,0.0,flat,,reversable defect,1,1,Heart disease,45–54
+622,48,Male,Switzerland,asymptomatic,115.0,,,normal,128.0,0.0,0.0,flat,,fixed defect,2,1,Heart disease,45–54
+623,50,Female,Switzerland,asymptomatic,160.0,,,normal,110.0,0.0,0.0,,,normal,1,1,Heart disease,45–54
+624,50,Male,Switzerland,asymptomatic,115.0,,0.0,normal,120.0,1.0,0.5,flat,,fixed defect,3,1,Heart disease,45–54
+625,50,Male,Switzerland,asymptomatic,120.0,,0.0,st-t abnormality,156.0,1.0,0.0,upsloping,,fixed defect,3,1,Heart disease,45–54
+626,50,Male,Switzerland,asymptomatic,145.0,,,normal,139.0,1.0,0.7,flat,,,1,1,Heart disease,45–54
+627,51,Female,Switzerland,asymptomatic,120.0,,,normal,127.0,1.0,1.5,upsloping,,,2,1,Heart disease,45–54
+628,51,Male,Switzerland,asymptomatic,110.0,,,normal,92.0,0.0,0.0,flat,,,4,1,Heart disease,45–54
+629,51,Male,Switzerland,asymptomatic,120.0,,1.0,normal,104.0,0.0,0.0,flat,,normal,3,1,Heart disease,45–54
+630,51,Male,Switzerland,asymptomatic,130.0,,,normal,170.0,0.0,-0.7,upsloping,,,2,1,Heart disease,45–54
+631,51,Male,Switzerland,asymptomatic,130.0,,,st-t abnormality,163.0,0.0,0.0,,,reversable defect,1,1,Heart disease,45–54
+632,51,Male,Switzerland,asymptomatic,140.0,,0.0,normal,60.0,0.0,0.0,flat,,normal,2,1,Heart disease,45–54
+633,51,Male,Switzerland,asymptomatic,95.0,,,normal,126.0,0.0,2.2,flat,,,2,1,Heart disease,45–54
+634,52,Male,Switzerland,asymptomatic,130.0,,,normal,120.0,0.0,0.0,flat,,reversable defect,2,1,Heart disease,45–54
+635,52,Male,Switzerland,asymptomatic,135.0,,,normal,128.0,1.0,2.0,flat,,reversable defect,2,1,Heart disease,45–54
+636,52,Male,Switzerland,asymptomatic,165.0,,,normal,122.0,1.0,1.0,upsloping,,reversable defect,2,1,Heart disease,45–54
+637,52,Male,Switzerland,asymptomatic,95.0,,,normal,82.0,1.0,,,,,2,1,Heart disease,45–54
+638,53,Male,Switzerland,atypical angina,120.0,,0.0,normal,95.0,0.0,0.0,flat,,normal,3,1,Heart disease,45–54
+639,53,Male,Switzerland,atypical angina,130.0,,,st-t abnormality,120.0,0.0,0.7,downsloping,,,0,0,No heart disease,45–54
+640,53,Male,Switzerland,non-anginal,105.0,,0.0,normal,115.0,0.0,0.0,flat,,reversable defect,1,1,Heart disease,45–54
+641,53,Male,Switzerland,non-anginal,160.0,,,lv hypertrophy,122.0,1.0,0.0,,,reversable defect,1,1,Heart disease,45–54
+642,53,Male,Switzerland,asymptomatic,120.0,,,normal,120.0,0.0,0.0,flat,,reversable defect,1,1,Heart disease,45–54
+643,53,Male,Switzerland,asymptomatic,125.0,,,normal,120.0,0.0,1.5,upsloping,,,4,1,Heart disease,45–54
+644,53,Male,Switzerland,asymptomatic,130.0,,0.0,lv hypertrophy,135.0,1.0,1.0,flat,,reversable defect,2,1,Heart disease,45–54
+645,53,Male,Switzerland,asymptomatic,80.0,,,normal,141.0,1.0,2.0,downsloping,,,0,0,No heart disease,45–54
+646,54,Male,Switzerland,asymptomatic,120.0,,0.0,normal,155.0,0.0,0.0,flat,,reversable defect,2,1,Heart disease,45–54
+647,54,Male,Switzerland,asymptomatic,130.0,,,normal,110.0,1.0,3.0,flat,,reversable defect,3,1,Heart disease,45–54
+648,54,Male,Switzerland,asymptomatic,180.0,,,normal,150.0,0.0,1.5,flat,,reversable defect,1,1,Heart disease,45–54
+649,55,Male,Switzerland,atypical angina,140.0,,,st-t abnormality,150.0,0.0,0.2,upsloping,,,0,0,No heart disease,55–64
+650,55,Male,Switzerland,asymptomatic,115.0,,,normal,155.0,0.0,0.1,flat,,,1,1,Heart disease,55–64
+651,55,Male,Switzerland,asymptomatic,120.0,,0.0,st-t abnormality,92.0,0.0,0.3,upsloping,,reversable defect,4,1,Heart disease,55–64
+652,55,Male,Switzerland,asymptomatic,140.0,,0.0,normal,83.0,0.0,0.0,flat,,reversable defect,2,1,Heart disease,55–64
+653,56,Male,Switzerland,non-anginal,120.0,,0.0,normal,97.0,0.0,0.0,flat,,reversable defect,0,0,No heart disease,55–64
+654,56,Male,Switzerland,non-anginal,125.0,,,normal,98.0,0.0,-2.0,flat,,reversable defect,2,1,Heart disease,55–64
+655,56,Male,Switzerland,non-anginal,155.0,,0.0,st-t abnormality,99.0,0.0,0.0,flat,,normal,2,1,Heart disease,55–64
+656,56,Male,Switzerland,asymptomatic,115.0,,,st-t abnormality,82.0,0.0,-1.0,upsloping,,,1,1,Heart disease,55–64
+657,56,Male,Switzerland,asymptomatic,120.0,,0.0,st-t abnormality,100.0,1.0,-1.0,downsloping,,reversable defect,2,1,Heart disease,55–64
+658,56,Male,Switzerland,asymptomatic,120.0,,0.0,st-t abnormality,148.0,0.0,0.0,flat,,,2,1,Heart disease,55–64
+659,56,Male,Switzerland,asymptomatic,125.0,,1.0,normal,103.0,1.0,1.0,flat,,reversable defect,3,1,Heart disease,55–64
+660,56,Male,Switzerland,asymptomatic,140.0,,,normal,121.0,1.0,1.8,upsloping,,,1,1,Heart disease,55–64
+661,57,Male,Switzerland,non-anginal,105.0,,,normal,148.0,0.0,0.3,flat,,,1,1,Heart disease,55–64
+662,57,Male,Switzerland,asymptomatic,110.0,,,st-t abnormality,131.0,1.0,1.4,upsloping,1.0,,3,1,Heart disease,55–64
+663,57,Male,Switzerland,asymptomatic,140.0,,0.0,normal,120.0,1.0,2.0,flat,,fixed defect,2,1,Heart disease,55–64
+664,57,Male,Switzerland,asymptomatic,140.0,,,normal,100.0,1.0,0.0,,,fixed defect,3,1,Heart disease,55–64
+665,57,Male,Switzerland,asymptomatic,160.0,,,normal,98.0,1.0,2.0,flat,,reversable defect,2,1,Heart disease,55–64
+666,57,Male,Switzerland,asymptomatic,95.0,,,normal,182.0,0.0,0.7,downsloping,,,1,1,Heart disease,55–64
+667,58,Male,Switzerland,asymptomatic,115.0,,,normal,138.0,0.0,0.5,upsloping,,,1,1,Heart disease,55–64
+668,58,Male,Switzerland,asymptomatic,130.0,,0.0,st-t abnormality,100.0,1.0,1.0,flat,,fixed defect,4,1,Heart disease,55–64
+669,58,Male,Switzerland,asymptomatic,170.0,,,st-t abnormality,105.0,1.0,0.0,,,normal,1,1,Heart disease,55–64
+670,59,Male,Switzerland,non-anginal,125.0,,,normal,175.0,0.0,2.6,flat,,,1,1,Heart disease,55–64
+671,59,Male,Switzerland,asymptomatic,110.0,,,normal,94.0,0.0,0.0,,,fixed defect,3,1,Heart disease,55–64
+672,59,Male,Switzerland,asymptomatic,120.0,,0.0,normal,115.0,0.0,0.0,flat,,normal,2,1,Heart disease,55–64
+673,59,Male,Switzerland,asymptomatic,125.0,,,normal,119.0,1.0,0.9,upsloping,,,1,1,Heart disease,55–64
+674,59,Male,Switzerland,asymptomatic,135.0,,0.0,normal,115.0,1.0,1.0,flat,,reversable defect,1,1,Heart disease,55–64
+675,60,Male,Switzerland,non-anginal,115.0,,,normal,143.0,0.0,2.4,upsloping,,,1,1,Heart disease,55–64
+676,60,Male,Switzerland,asymptomatic,125.0,,,normal,110.0,0.0,0.1,upsloping,2.0,,3,1,Heart disease,55–64
+677,60,Male,Switzerland,asymptomatic,130.0,,,st-t abnormality,130.0,1.0,1.1,downsloping,1.0,,1,1,Heart disease,55–64
+678,60,Male,Switzerland,asymptomatic,135.0,,0.0,normal,63.0,1.0,0.5,upsloping,,reversable defect,3,1,Heart disease,55–64
+679,60,Male,Switzerland,asymptomatic,160.0,,0.0,st-t abnormality,99.0,1.0,0.5,flat,,reversable defect,3,1,Heart disease,55–64
+680,60,Male,Switzerland,asymptomatic,160.0,,,normal,149.0,0.0,0.4,flat,,,1,1,Heart disease,55–64
+681,61,Male,Switzerland,non-anginal,200.0,,,st-t abnormality,70.0,0.0,0.0,,,normal,3,1,Heart disease,55–64
+682,61,Male,Switzerland,asymptomatic,105.0,,,normal,110.0,1.0,1.5,upsloping,,,1,1,Heart disease,55–64
+683,61,Male,Switzerland,asymptomatic,110.0,,,normal,113.0,0.0,1.4,flat,,,1,1,Heart disease,55–64
+684,61,Male,Switzerland,asymptomatic,125.0,,0.0,normal,105.0,1.0,0.0,downsloping,,reversable defect,3,1,Heart disease,55–64
+685,61,Male,Switzerland,asymptomatic,130.0,,0.0,lv hypertrophy,115.0,0.0,0.0,flat,,reversable defect,3,1,Heart disease,55–64
+686,61,Male,Switzerland,asymptomatic,130.0,,,normal,77.0,0.0,2.5,flat,,,3,1,Heart disease,55–64
+687,61,Male,Switzerland,asymptomatic,150.0,,0.0,normal,105.0,1.0,0.0,flat,,reversable defect,1,1,Heart disease,55–64
+688,61,Male,Switzerland,asymptomatic,150.0,,0.0,normal,117.0,1.0,2.0,flat,,reversable defect,2,1,Heart disease,55–64
+689,61,Male,Switzerland,asymptomatic,160.0,,1.0,st-t abnormality,145.0,0.0,1.0,flat,,reversable defect,2,1,Heart disease,55–64
+690,62,Female,Switzerland,typical angina,140.0,,,normal,143.0,0.0,0.0,,,normal,2,1,Heart disease,55–64
+691,62,Female,Switzerland,asymptomatic,120.0,,,st-t abnormality,123.0,1.0,1.7,downsloping,,,1,1,Heart disease,55–64
+692,62,Male,Switzerland,typical angina,120.0,,,lv hypertrophy,134.0,0.0,-0.8,flat,2.0,,1,1,Heart disease,55–64
+693,62,Male,Switzerland,non-anginal,160.0,,0.0,normal,72.0,1.0,0.0,flat,,normal,3,1,Heart disease,55–64
+694,62,Male,Switzerland,asymptomatic,115.0,,,normal,128.0,1.0,2.5,downsloping,,,2,1,Heart disease,55–64
+695,62,Male,Switzerland,asymptomatic,115.0,,,normal,72.0,1.0,-0.5,flat,,normal,1,1,Heart disease,55–64
+696,62,Male,Switzerland,asymptomatic,150.0,,,st-t abnormality,78.0,0.0,2.0,flat,,reversable defect,3,1,Heart disease,55–64
+697,63,Male,Switzerland,asymptomatic,100.0,,,normal,109.0,0.0,-0.9,flat,,,1,1,Heart disease,55–64
+698,63,Male,Switzerland,asymptomatic,140.0,,,lv hypertrophy,149.0,0.0,2.0,upsloping,,,2,1,Heart disease,55–64
+699,63,Male,Switzerland,asymptomatic,150.0,,0.0,normal,86.0,1.0,2.0,flat,,,3,1,Heart disease,55–64
+700,63,Male,Switzerland,asymptomatic,150.0,,,st-t abnormality,154.0,0.0,3.7,upsloping,,,3,1,Heart disease,55–64
+701,63,Male,Switzerland,asymptomatic,185.0,,0.0,normal,98.0,1.0,0.0,upsloping,,reversable defect,1,1,Heart disease,55–64
+702,64,Female,Switzerland,asymptomatic,200.0,,0.0,normal,140.0,1.0,1.0,flat,,normal,3,1,Heart disease,55–64
+703,64,Female,Switzerland,asymptomatic,95.0,,,normal,145.0,0.0,1.1,downsloping,,,1,1,Heart disease,55–64
+704,64,Male,Switzerland,asymptomatic,110.0,,,normal,114.0,1.0,1.3,downsloping,,,1,1,Heart disease,55–64
+705,65,Male,Switzerland,asymptomatic,115.0,,0.0,normal,93.0,1.0,0.0,flat,,reversable defect,1,1,Heart disease,65+
+706,65,Male,Switzerland,asymptomatic,145.0,,,st-t abnormality,67.0,0.0,,,,fixed defect,3,1,Heart disease,65+
+707,65,Male,Switzerland,asymptomatic,155.0,,,normal,154.0,0.0,1.0,upsloping,,,0,0,No heart disease,65+
+708,65,Male,Switzerland,asymptomatic,160.0,,1.0,st-t abnormality,122.0,0.0,,,,reversable defect,3,1,Heart disease,65+
+709,66,Female,Switzerland,asymptomatic,155.0,,,normal,90.0,0.0,0.0,,,reversable defect,1,1,Heart disease,65+
+710,66,Male,Switzerland,asymptomatic,150.0,,0.0,normal,108.0,1.0,2.0,flat,,reversable defect,3,1,Heart disease,65+
+711,67,Male,Switzerland,typical angina,145.0,,0.0,lv hypertrophy,125.0,0.0,0.0,flat,,normal,2,1,Heart disease,65+
+712,68,Male,Switzerland,asymptomatic,135.0,,0.0,st-t abnormality,120.0,1.0,0.0,upsloping,,reversable defect,3,1,Heart disease,65+
+713,68,Male,Switzerland,asymptomatic,145.0,,,normal,136.0,0.0,1.8,upsloping,,,1,1,Heart disease,65+
+714,69,Male,Switzerland,asymptomatic,135.0,,0.0,normal,130.0,0.0,0.0,flat,,fixed defect,1,1,Heart disease,65+
+715,69,Male,Switzerland,asymptomatic,,,0.0,st-t abnormality,,,,,,reversable defect,3,1,Heart disease,65+
+716,70,Male,Switzerland,asymptomatic,115.0,,0.0,st-t abnormality,92.0,1.0,0.0,flat,,reversable defect,1,1,Heart disease,65+
+717,70,Male,Switzerland,asymptomatic,140.0,,1.0,normal,157.0,1.0,2.0,flat,,reversable defect,3,1,Heart disease,65+
+718,72,Male,Switzerland,non-anginal,160.0,,,lv hypertrophy,114.0,0.0,1.6,flat,2.0,,0,0,No heart disease,65+
+719,73,Female,Switzerland,non-anginal,160.0,,0.0,st-t abnormality,121.0,0.0,0.0,upsloping,,normal,1,1,Heart disease,65+
+720,74,Male,Switzerland,atypical angina,145.0,,,st-t abnormality,123.0,0.0,1.3,upsloping,,,1,1,Heart disease,65+
+721,63,Male,VA Long Beach,asymptomatic,140.0,260.0,0.0,st-t abnormality,112.0,1.0,3.0,flat,,,2,1,Heart disease,55–64
+722,44,Male,VA Long Beach,asymptomatic,130.0,209.0,0.0,st-t abnormality,127.0,0.0,0.0,,,,0,0,No heart disease,<45
+723,60,Male,VA Long Beach,asymptomatic,132.0,218.0,0.0,st-t abnormality,140.0,1.0,1.5,downsloping,,,2,1,Heart disease,55–64
+724,55,Male,VA Long Beach,asymptomatic,142.0,228.0,0.0,st-t abnormality,149.0,1.0,2.5,upsloping,,,1,1,Heart disease,55–64
+725,66,Male,VA Long Beach,non-anginal,110.0,213.0,1.0,lv hypertrophy,99.0,1.0,1.3,flat,,,0,0,No heart disease,65+
+726,66,Male,VA Long Beach,non-anginal,120.0,,0.0,st-t abnormality,120.0,0.0,-0.5,upsloping,,,0,0,No heart disease,65+
+727,65,Male,VA Long Beach,asymptomatic,150.0,236.0,1.0,st-t abnormality,105.0,1.0,0.0,,,,3,1,Heart disease,65+
+728,60,Male,VA Long Beach,non-anginal,180.0,,0.0,st-t abnormality,140.0,1.0,1.5,flat,,,0,0,No heart disease,55–64
+729,60,Male,VA Long Beach,non-anginal,120.0,,,normal,141.0,1.0,2.0,upsloping,,,3,1,Heart disease,55–64
+730,60,Male,VA Long Beach,atypical angina,160.0,267.0,1.0,st-t abnormality,157.0,0.0,0.5,flat,,,1,1,Heart disease,55–64
+731,56,Male,VA Long Beach,atypical angina,126.0,166.0,0.0,st-t abnormality,140.0,0.0,0.0,,,,0,0,No heart disease,55–64
+732,59,Male,VA Long Beach,asymptomatic,140.0,,0.0,st-t abnormality,117.0,1.0,1.0,flat,,,1,1,Heart disease,55–64
+733,62,Male,VA Long Beach,asymptomatic,110.0,,0.0,normal,120.0,1.0,0.5,flat,,normal,1,1,Heart disease,55–64
+734,63,Male,VA Long Beach,non-anginal,,,0.0,lv hypertrophy,,,,,,,1,1,Heart disease,55–64
+735,57,Male,VA Long Beach,asymptomatic,128.0,,1.0,st-t abnormality,148.0,1.0,1.0,flat,,,1,1,Heart disease,55–64
+736,62,Male,VA Long Beach,asymptomatic,120.0,220.0,0.0,st-t abnormality,86.0,0.0,0.0,,,,0,0,No heart disease,55–64
+737,63,Male,VA Long Beach,asymptomatic,170.0,177.0,0.0,normal,84.0,1.0,2.5,downsloping,,,4,1,Heart disease,55–64
+738,46,Male,VA Long Beach,asymptomatic,110.0,236.0,0.0,normal,125.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+739,63,Male,VA Long Beach,asymptomatic,126.0,,0.0,st-t abnormality,120.0,0.0,1.5,downsloping,,,0,0,No heart disease,55–64
+740,60,Male,VA Long Beach,asymptomatic,152.0,,0.0,st-t abnormality,118.0,1.0,0.0,,,reversable defect,0,0,No heart disease,55–64
+741,58,Male,VA Long Beach,asymptomatic,116.0,,0.0,normal,124.0,0.0,1.0,upsloping,,,2,1,Heart disease,55–64
+742,64,Male,VA Long Beach,asymptomatic,120.0,,1.0,st-t abnormality,106.0,0.0,2.0,flat,,,1,1,Heart disease,55–64
+743,63,Male,VA Long Beach,non-anginal,130.0,,0.0,st-t abnormality,111.0,1.0,0.0,,,,3,1,Heart disease,55–64
+744,74,Male,VA Long Beach,non-anginal,,,0.0,normal,,,,,,,0,0,No heart disease,65+
+745,52,Male,VA Long Beach,non-anginal,128.0,,0.0,st-t abnormality,180.0,0.0,3.0,upsloping,,,2,1,Heart disease,45–54
+746,69,Male,VA Long Beach,asymptomatic,130.0,,1.0,st-t abnormality,129.0,0.0,1.0,flat,,fixed defect,2,1,Heart disease,65+
+747,51,Male,VA Long Beach,asymptomatic,,,1.0,st-t abnormality,,,,,,,2,1,Heart disease,45–54
+748,60,Male,VA Long Beach,asymptomatic,130.0,186.0,1.0,st-t abnormality,140.0,1.0,0.5,flat,,,1,1,Heart disease,55–64
+749,56,Male,VA Long Beach,asymptomatic,120.0,100.0,0.0,normal,120.0,1.0,1.5,flat,0.0,reversable defect,1,1,Heart disease,55–64
+750,55,Male,VA Long Beach,non-anginal,,228.0,0.0,st-t abnormality,,,,,,,3,1,Heart disease,55–64
+751,54,Male,VA Long Beach,asymptomatic,,,0.0,st-t abnormality,,,,,,,3,1,Heart disease,45–54
+752,77,Male,VA Long Beach,asymptomatic,124.0,171.0,0.0,st-t abnormality,110.0,1.0,2.0,upsloping,,,3,1,Heart disease,65+
+753,63,Male,VA Long Beach,asymptomatic,160.0,230.0,1.0,normal,105.0,1.0,1.0,flat,,,3,1,Heart disease,55–64
+754,55,Male,VA Long Beach,non-anginal,,,0.0,normal,155.0,0.0,1.5,flat,,,3,1,Heart disease,55–64
+755,52,Male,VA Long Beach,non-anginal,122.0,,0.0,normal,110.0,1.0,2.0,downsloping,,,2,1,Heart disease,45–54
+756,64,Male,VA Long Beach,asymptomatic,144.0,,0.0,st-t abnormality,122.0,1.0,1.0,flat,,,3,1,Heart disease,55–64
+757,60,Male,VA Long Beach,asymptomatic,,281.0,0.0,st-t abnormality,,,,,,,2,1,Heart disease,55–64
+758,60,Male,VA Long Beach,asymptomatic,120.0,,0.0,normal,133.0,1.0,2.0,upsloping,,reversable defect,0,0,No heart disease,55–64
+759,58,Male,VA Long Beach,asymptomatic,,203.0,1.0,normal,,,,,,,1,1,Heart disease,55–64
+760,59,Male,VA Long Beach,asymptomatic,154.0,,0.0,st-t abnormality,131.0,1.0,1.5,,0.0,,0,0,No heart disease,55–64
+761,61,Male,VA Long Beach,non-anginal,120.0,,0.0,normal,80.0,1.0,0.0,flat,,,3,1,Heart disease,55–64
+762,40,Male,VA Long Beach,asymptomatic,125.0,,1.0,normal,165.0,0.0,0.0,,,reversable defect,1,1,Heart disease,<45
+763,61,Male,VA Long Beach,asymptomatic,,,1.0,st-t abnormality,86.0,0.0,1.5,flat,,reversable defect,3,1,Heart disease,55–64
+764,41,Male,VA Long Beach,asymptomatic,104.0,,0.0,st-t abnormality,111.0,0.0,0.0,,,,0,0,No heart disease,<45
+765,57,Male,VA Long Beach,asymptomatic,,277.0,1.0,st-t abnormality,,,,,,,4,1,Heart disease,55–64
+766,63,Male,VA Long Beach,asymptomatic,136.0,,0.0,normal,84.0,1.0,0.0,,,reversable defect,2,1,Heart disease,55–64
+767,59,Male,VA Long Beach,asymptomatic,122.0,233.0,0.0,normal,117.0,1.0,1.3,downsloping,,,1,1,Heart disease,55–64
+768,51,Male,VA Long Beach,asymptomatic,128.0,,0.0,normal,107.0,0.0,0.0,,,,0,0,No heart disease,45–54
+769,59,Male,VA Long Beach,non-anginal,,,0.0,normal,128.0,1.0,2.0,downsloping,,,2,1,Heart disease,55–64
+770,42,Male,VA Long Beach,non-anginal,134.0,240.0,,normal,160.0,0.0,0.0,,,,0,0,No heart disease,<45
+771,55,Male,VA Long Beach,non-anginal,120.0,,0.0,st-t abnormality,125.0,1.0,2.5,flat,,reversable defect,1,1,Heart disease,55–64
+772,63,Female,VA Long Beach,atypical angina,,,0.0,normal,,,,,,,0,0,No heart disease,55–64
+773,62,Male,VA Long Beach,asymptomatic,152.0,153.0,0.0,st-t abnormality,97.0,1.0,1.6,upsloping,,reversable defect,2,1,Heart disease,55–64
+774,56,Male,VA Long Beach,atypical angina,124.0,224.0,1.0,normal,161.0,0.0,2.0,flat,,,0,0,No heart disease,55–64
+775,53,Male,VA Long Beach,asymptomatic,126.0,,0.0,normal,106.0,0.0,0.0,,,,1,1,Heart disease,45–54
+776,68,Male,VA Long Beach,asymptomatic,138.0,,0.0,normal,130.0,1.0,3.0,flat,,,2,1,Heart disease,65+
+777,53,Male,VA Long Beach,asymptomatic,154.0,,,st-t abnormality,140.0,1.0,1.5,flat,,,2,1,Heart disease,45–54
+778,60,Male,VA Long Beach,non-anginal,,316.0,1.0,st-t abnormality,,,,,,,3,1,Heart disease,55–64
+779,62,Male,VA Long Beach,atypical angina,,,0.0,normal,,,,,,,0,0,No heart disease,55–64
+780,59,Male,VA Long Beach,asymptomatic,178.0,,1.0,lv hypertrophy,120.0,1.0,0.0,,,reversable defect,1,1,Heart disease,55–64
+781,51,Male,VA Long Beach,asymptomatic,,218.0,1.0,lv hypertrophy,,,,,,,0,0,No heart disease,45–54
+782,61,Male,VA Long Beach,asymptomatic,110.0,,,normal,108.0,1.0,2.0,downsloping,,,2,1,Heart disease,55–64
+783,57,Male,VA Long Beach,asymptomatic,130.0,311.0,,st-t abnormality,148.0,1.0,2.0,flat,,,1,1,Heart disease,55–64
+784,56,Male,VA Long Beach,non-anginal,170.0,,0.0,lv hypertrophy,123.0,1.0,2.5,,,,4,1,Heart disease,55–64
+785,58,Male,VA Long Beach,atypical angina,126.0,,1.0,normal,110.0,1.0,2.0,flat,,,2,1,Heart disease,55–64
+786,69,Male,VA Long Beach,non-anginal,140.0,,,st-t abnormality,118.0,0.0,2.5,downsloping,,,2,1,Heart disease,65+
+787,67,Male,VA Long Beach,typical angina,142.0,270.0,1.0,normal,125.0,0.0,2.5,upsloping,,,3,1,Heart disease,65+
+788,58,Male,VA Long Beach,asymptomatic,120.0,,0.0,lv hypertrophy,106.0,1.0,1.5,downsloping,,reversable defect,1,1,Heart disease,55–64
+789,65,Male,VA Long Beach,asymptomatic,,,0.0,normal,,,,,,,1,1,Heart disease,65+
+790,63,Male,VA Long Beach,atypical angina,,217.0,1.0,st-t abnormality,,,,,,,1,1,Heart disease,55–64
+791,55,Male,VA Long Beach,atypical angina,110.0,214.0,1.0,st-t abnormality,180.0,0.0,,,,,0,0,No heart disease,55–64
+792,57,Male,VA Long Beach,asymptomatic,140.0,214.0,0.0,st-t abnormality,144.0,1.0,2.0,flat,,fixed defect,2,1,Heart disease,55–64
+793,65,Male,VA Long Beach,typical angina,,252.0,0.0,normal,,,,,,,0,0,No heart disease,65+
+794,54,Male,VA Long Beach,asymptomatic,136.0,220.0,0.0,normal,140.0,1.0,3.0,flat,,,3,1,Heart disease,45–54
+795,72,Male,VA Long Beach,non-anginal,120.0,214.0,0.0,normal,102.0,1.0,1.0,flat,,,3,1,Heart disease,65+
+796,75,Male,VA Long Beach,asymptomatic,170.0,203.0,1.0,st-t abnormality,108.0,0.0,0.0,,,reversable defect,1,1,Heart disease,65+
+797,49,Male,VA Long Beach,typical angina,130.0,,0.0,st-t abnormality,145.0,0.0,3.0,flat,,,2,1,Heart disease,45–54
+798,51,Male,VA Long Beach,non-anginal,,339.0,0.0,normal,,,,,,,3,1,Heart disease,45–54
+799,60,Male,VA Long Beach,asymptomatic,142.0,216.0,0.0,normal,110.0,1.0,2.5,flat,,,2,1,Heart disease,55–64
+800,64,Female,VA Long Beach,asymptomatic,142.0,276.0,0.0,normal,140.0,1.0,1.0,flat,,reversable defect,1,1,Heart disease,55–64
+801,58,Male,VA Long Beach,asymptomatic,132.0,458.0,1.0,normal,69.0,0.0,1.0,downsloping,,,0,0,No heart disease,55–64
+802,61,Male,VA Long Beach,asymptomatic,146.0,241.0,0.0,normal,148.0,1.0,3.0,downsloping,,,2,1,Heart disease,55–64
+803,67,Male,VA Long Beach,asymptomatic,160.0,384.0,1.0,st-t abnormality,130.0,1.0,0.0,flat,,,2,1,Heart disease,65+
+804,62,Male,VA Long Beach,asymptomatic,135.0,297.0,0.0,normal,130.0,1.0,1.0,flat,,,2,1,Heart disease,55–64
+805,65,Male,VA Long Beach,asymptomatic,136.0,248.0,0.0,normal,140.0,1.0,4.0,downsloping,,,4,1,Heart disease,65+
+806,63,Male,VA Long Beach,asymptomatic,130.0,308.0,0.0,normal,138.0,1.0,2.0,flat,,,2,1,Heart disease,55–64
+807,69,Male,VA Long Beach,asymptomatic,140.0,208.0,0.0,st-t abnormality,140.0,1.0,2.0,,,,3,1,Heart disease,65+
+808,51,Male,VA Long Beach,asymptomatic,,227.0,1.0,st-t abnormality,,,,,,,0,0,No heart disease,45–54
+809,62,Male,VA Long Beach,asymptomatic,158.0,210.0,1.0,normal,112.0,1.0,3.0,downsloping,,,1,1,Heart disease,55–64
+810,55,Male,VA Long Beach,non-anginal,,245.0,1.0,st-t abnormality,,,,,,,1,1,Heart disease,55–64
+811,75,Male,VA Long Beach,asymptomatic,136.0,225.0,0.0,normal,112.0,1.0,3.0,flat,,,3,1,Heart disease,65+
+812,40,Male,VA Long Beach,non-anginal,106.0,240.0,0.0,normal,80.0,1.0,0.0,,,reversable defect,0,0,No heart disease,<45
+813,67,Male,VA Long Beach,asymptomatic,120.0,,1.0,normal,150.0,0.0,1.5,downsloping,,,3,1,Heart disease,65+
+814,58,Male,VA Long Beach,asymptomatic,110.0,198.0,0.0,normal,110.0,0.0,0.0,,,,1,1,Heart disease,55–64
+815,60,Male,VA Long Beach,asymptomatic,,195.0,0.0,normal,,,,,,,0,0,No heart disease,55–64
+816,63,Male,VA Long Beach,asymptomatic,160.0,267.0,1.0,st-t abnormality,88.0,1.0,2.0,,,,3,1,Heart disease,55–64
+817,35,Male,VA Long Beach,non-anginal,,161.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,<45
+818,62,Male,VA Long Beach,typical angina,112.0,258.0,0.0,st-t abnormality,150.0,1.0,,,,,1,1,Heart disease,55–64
+819,43,Male,VA Long Beach,asymptomatic,122.0,,0.0,normal,120.0,0.0,0.5,upsloping,,,1,1,Heart disease,<45
+820,63,Male,VA Long Beach,non-anginal,130.0,,1.0,st-t abnormality,160.0,0.0,3.0,flat,,,0,0,No heart disease,55–64
+821,68,Male,VA Long Beach,non-anginal,150.0,195.0,1.0,normal,132.0,0.0,0.0,,,fixed defect,1,1,Heart disease,65+
+822,65,Male,VA Long Beach,asymptomatic,150.0,235.0,0.0,normal,120.0,1.0,1.5,flat,,,3,1,Heart disease,65+
+823,48,Male,VA Long Beach,non-anginal,102.0,,,st-t abnormality,110.0,1.0,1.0,downsloping,,,1,1,Heart disease,45–54
+824,63,Male,VA Long Beach,asymptomatic,96.0,305.0,0.0,st-t abnormality,121.0,1.0,1.0,upsloping,,,1,1,Heart disease,55–64
+825,64,Male,VA Long Beach,asymptomatic,130.0,223.0,0.0,st-t abnormality,128.0,0.0,0.5,flat,,,0,0,No heart disease,55–64
+826,61,Male,VA Long Beach,asymptomatic,120.0,282.0,0.0,st-t abnormality,135.0,1.0,4.0,downsloping,,fixed defect,3,1,Heart disease,55–64
+827,50,Male,VA Long Beach,asymptomatic,144.0,349.0,0.0,lv hypertrophy,120.0,1.0,1.0,upsloping,,reversable defect,1,1,Heart disease,45–54
+828,59,Male,VA Long Beach,asymptomatic,124.0,,0.0,normal,117.0,1.0,1.0,flat,,,1,1,Heart disease,55–64
+829,55,Male,VA Long Beach,asymptomatic,150.0,160.0,0.0,st-t abnormality,150.0,0.0,0.0,,,,0,0,No heart disease,55–64
+830,45,Male,VA Long Beach,non-anginal,,236.0,0.0,normal,,,,,,,0,0,No heart disease,45–54
+831,65,Male,VA Long Beach,asymptomatic,,312.0,0.0,lv hypertrophy,,,,,,,3,1,Heart disease,65+
+832,61,Male,VA Long Beach,atypical angina,,283.0,0.0,normal,,,,,,,0,0,No heart disease,55–64
+833,49,Male,VA Long Beach,non-anginal,,142.0,0.0,normal,,,,,,,3,1,Heart disease,45–54
+834,72,Male,VA Long Beach,asymptomatic,,211.0,0.0,normal,,,,,,,1,1,Heart disease,65+
+835,50,Male,VA Long Beach,asymptomatic,,218.0,0.0,normal,,,,,,,1,1,Heart disease,45–54
+836,64,Male,VA Long Beach,asymptomatic,,306.0,1.0,st-t abnormality,,,,,,,3,1,Heart disease,55–64
+837,55,Male,VA Long Beach,asymptomatic,116.0,186.0,1.0,st-t abnormality,102.0,0.0,0.0,,,,2,1,Heart disease,55–64
+838,63,Male,VA Long Beach,asymptomatic,110.0,252.0,0.0,st-t abnormality,140.0,1.0,2.0,flat,,,2,1,Heart disease,55–64
+839,59,Male,VA Long Beach,asymptomatic,125.0,222.0,0.0,normal,135.0,1.0,2.5,downsloping,,,3,1,Heart disease,55–64
+840,56,Male,VA Long Beach,asymptomatic,,,0.0,lv hypertrophy,,,,,,,1,1,Heart disease,55–64
+841,62,Male,VA Long Beach,non-anginal,,,1.0,st-t abnormality,,,,,,,2,1,Heart disease,55–64
+842,74,Male,VA Long Beach,asymptomatic,150.0,258.0,1.0,st-t abnormality,130.0,1.0,4.0,downsloping,,,3,1,Heart disease,65+
+843,54,Male,VA Long Beach,asymptomatic,130.0,202.0,1.0,normal,112.0,1.0,2.0,flat,,,1,1,Heart disease,45–54
+844,57,Male,VA Long Beach,asymptomatic,110.0,197.0,0.0,lv hypertrophy,100.0,0.0,0.0,,,,0,0,No heart disease,55–64
+845,62,Male,VA Long Beach,non-anginal,,204.0,0.0,st-t abnormality,,,,,,,1,1,Heart disease,55–64
+846,76,Male,VA Long Beach,non-anginal,104.0,,0.0,lv hypertrophy,120.0,0.0,3.5,downsloping,,,4,1,Heart disease,65+
+847,54,Female,VA Long Beach,asymptomatic,138.0,274.0,0.0,normal,105.0,1.0,1.5,flat,,,1,1,Heart disease,45–54
+848,70,Male,VA Long Beach,asymptomatic,170.0,192.0,0.0,st-t abnormality,129.0,1.0,3.0,downsloping,,,2,1,Heart disease,65+
+849,61,Female,VA Long Beach,atypical angina,140.0,298.0,1.0,normal,120.0,1.0,0.0,,,reversable defect,0,0,No heart disease,55–64
+850,48,Male,VA Long Beach,asymptomatic,,272.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,45–54
+851,48,Male,VA Long Beach,non-anginal,132.0,220.0,1.0,st-t abnormality,162.0,0.0,0.0,,,fixed defect,1,1,Heart disease,45–54
+852,61,Male,VA Long Beach,typical angina,142.0,200.0,1.0,st-t abnormality,100.0,0.0,1.5,downsloping,,,3,1,Heart disease,55–64
+853,66,Male,VA Long Beach,asymptomatic,112.0,261.0,0.0,normal,140.0,0.0,1.5,upsloping,,,1,1,Heart disease,65+
+854,68,Male,VA Long Beach,typical angina,,181.0,1.0,st-t abnormality,,,,,,,0,0,No heart disease,65+
+855,55,Male,VA Long Beach,asymptomatic,172.0,260.0,0.0,normal,73.0,0.0,2.0,,,,3,1,Heart disease,55–64
+856,62,Male,VA Long Beach,non-anginal,120.0,220.0,0.0,lv hypertrophy,86.0,0.0,0.0,,,,0,0,No heart disease,55–64
+857,71,Male,VA Long Beach,non-anginal,,221.0,0.0,normal,,,,,,,3,1,Heart disease,65+
+858,74,Male,VA Long Beach,typical angina,,216.0,1.0,normal,,,,,,,3,1,Heart disease,65+
+859,53,Male,VA Long Beach,non-anginal,155.0,175.0,1.0,st-t abnormality,160.0,0.0,,,,fixed defect,0,0,No heart disease,45–54
+860,58,Male,VA Long Beach,non-anginal,150.0,219.0,0.0,st-t abnormality,118.0,1.0,0.0,,,,2,1,Heart disease,55–64
+861,75,Male,VA Long Beach,asymptomatic,160.0,310.0,1.0,normal,112.0,1.0,2.0,downsloping,,reversable defect,0,0,No heart disease,65+
+862,56,Male,VA Long Beach,non-anginal,,208.0,1.0,st-t abnormality,,,,,,,4,1,Heart disease,55–64
+863,58,Male,VA Long Beach,non-anginal,,232.0,0.0,st-t abnormality,,,,,,,2,1,Heart disease,55–64
+864,64,Male,VA Long Beach,asymptomatic,134.0,273.0,0.0,normal,102.0,1.0,4.0,downsloping,,,4,1,Heart disease,55–64
+865,54,Male,VA Long Beach,non-anginal,,203.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,45–54
+866,54,Male,VA Long Beach,atypical angina,,182.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,45–54
+867,59,Male,VA Long Beach,asymptomatic,140.0,274.0,0.0,normal,154.0,1.0,2.0,flat,,,0,0,No heart disease,55–64
+868,55,Male,VA Long Beach,asymptomatic,,204.0,1.0,st-t abnormality,,,,,,,1,1,Heart disease,55–64
+869,57,Male,VA Long Beach,asymptomatic,144.0,270.0,1.0,st-t abnormality,160.0,1.0,2.0,flat,,,3,1,Heart disease,55–64
+870,61,Male,VA Long Beach,asymptomatic,,292.0,0.0,st-t abnormality,,,,,,,3,1,Heart disease,55–64
+871,41,Male,VA Long Beach,asymptomatic,150.0,171.0,0.0,normal,128.0,1.0,1.5,flat,,,0,0,No heart disease,<45
+872,71,Male,VA Long Beach,asymptomatic,130.0,221.0,0.0,st-t abnormality,115.0,1.0,0.0,,,,3,1,Heart disease,65+
+873,38,Male,VA Long Beach,asymptomatic,110.0,289.0,0.0,normal,105.0,1.0,1.5,downsloping,,,1,1,Heart disease,<45
+874,55,Male,VA Long Beach,asymptomatic,158.0,217.0,0.0,normal,110.0,1.0,2.5,flat,,,1,1,Heart disease,55–64
+875,56,Male,VA Long Beach,asymptomatic,128.0,223.0,0.0,st-t abnormality,119.0,1.0,2.0,downsloping,,,2,1,Heart disease,55–64
+876,69,Male,VA Long Beach,asymptomatic,,,1.0,normal,,,,,,,2,1,Heart disease,65+
+877,64,Male,VA Long Beach,asymptomatic,150.0,193.0,0.0,st-t abnormality,135.0,1.0,0.5,flat,,,2,1,Heart disease,55–64
+878,72,Male,VA Long Beach,asymptomatic,160.0,,1.0,lv hypertrophy,130.0,0.0,1.5,,,,2,1,Heart disease,65+
+879,69,Male,VA Long Beach,asymptomatic,,210.0,1.0,st-t abnormality,,,,,,,2,1,Heart disease,65+
+880,56,Male,VA Long Beach,asymptomatic,,282.0,1.0,normal,,,,,,,1,1,Heart disease,55–64
+881,62,Male,VA Long Beach,asymptomatic,,170.0,0.0,st-t abnormality,120.0,1.0,3.0,,,,4,1,Heart disease,55–64
+882,67,Male,VA Long Beach,asymptomatic,,369.0,0.0,normal,,,,,,,3,1,Heart disease,65+
+883,57,Male,VA Long Beach,asymptomatic,156.0,173.0,0.0,lv hypertrophy,119.0,1.0,3.0,downsloping,,,3,1,Heart disease,55–64
+884,69,Male,VA Long Beach,asymptomatic,,289.0,1.0,st-t abnormality,,,,,,,3,1,Heart disease,65+
+885,51,Male,VA Long Beach,asymptomatic,,,1.0,lv hypertrophy,,,,,,reversable defect,1,1,Heart disease,45–54
+886,48,Male,VA Long Beach,asymptomatic,140.0,,0.0,normal,159.0,1.0,1.5,upsloping,,,3,1,Heart disease,45–54
+887,69,Male,VA Long Beach,asymptomatic,122.0,216.0,1.0,lv hypertrophy,84.0,1.0,0.0,,,reversable defect,2,1,Heart disease,65+
+888,69,Male,VA Long Beach,non-anginal,,271.0,0.0,lv hypertrophy,,,,,,,0,0,No heart disease,65+
+889,64,Male,VA Long Beach,asymptomatic,,244.0,1.0,st-t abnormality,,,,,,,2,1,Heart disease,55–64
+890,57,Male,VA Long Beach,atypical angina,180.0,285.0,1.0,st-t abnormality,120.0,0.0,0.8,,,,1,1,Heart disease,55–64
+891,53,Male,VA Long Beach,asymptomatic,124.0,243.0,0.0,normal,122.0,1.0,2.0,flat,,reversable defect,1,1,Heart disease,45–54
+892,37,Male,VA Long Beach,non-anginal,118.0,240.0,0.0,lv hypertrophy,165.0,0.0,1.0,flat,,normal,0,0,No heart disease,<45
+893,67,Male,VA Long Beach,asymptomatic,140.0,219.0,0.0,st-t abnormality,122.0,1.0,2.0,flat,,reversable defect,3,1,Heart disease,65+
+894,74,Male,VA Long Beach,non-anginal,140.0,237.0,1.0,normal,94.0,0.0,0.0,,,,1,1,Heart disease,65+
+895,63,Male,VA Long Beach,atypical angina,,165.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,55–64
+896,58,Male,VA Long Beach,asymptomatic,100.0,213.0,0.0,st-t abnormality,110.0,0.0,0.0,,,,0,0,No heart disease,55–64
+897,61,Male,VA Long Beach,asymptomatic,190.0,287.0,1.0,lv hypertrophy,150.0,1.0,2.0,downsloping,,,4,1,Heart disease,55–64
+898,64,Male,VA Long Beach,asymptomatic,130.0,258.0,1.0,lv hypertrophy,130.0,0.0,0.0,,,fixed defect,2,1,Heart disease,55–64
+899,58,Male,VA Long Beach,asymptomatic,160.0,256.0,1.0,lv hypertrophy,113.0,1.0,1.0,upsloping,,,3,1,Heart disease,55–64
+900,60,Male,VA Long Beach,asymptomatic,130.0,186.0,1.0,lv hypertrophy,140.0,1.0,0.5,flat,,,1,1,Heart disease,55–64
+901,57,Male,VA Long Beach,asymptomatic,122.0,264.0,0.0,lv hypertrophy,100.0,0.0,0.0,,,,1,1,Heart disease,55–64
+902,55,Male,VA Long Beach,non-anginal,,,0.0,st-t abnormality,,,,,,,0,0,No heart disease,55–64
+903,55,Male,VA Long Beach,asymptomatic,120.0,226.0,0.0,lv hypertrophy,127.0,1.0,1.7,downsloping,,reversable defect,1,1,Heart disease,55–64
+904,56,Male,VA Long Beach,asymptomatic,130.0,203.0,1.0,normal,98.0,0.0,1.5,flat,,reversable defect,1,1,Heart disease,55–64
+905,57,Male,VA Long Beach,asymptomatic,130.0,207.0,0.0,st-t abnormality,96.0,1.0,1.0,flat,,,0,0,No heart disease,55–64
+906,61,Male,VA Long Beach,non-anginal,,284.0,0.0,normal,,,,,,,1,1,Heart disease,55–64
+907,61,Male,VA Long Beach,non-anginal,120.0,337.0,0.0,normal,98.0,1.0,0.0,,,,3,1,Heart disease,55–64
+908,58,Male,VA Long Beach,non-anginal,150.0,219.0,0.0,st-t abnormality,118.0,1.0,0.0,,,,2,1,Heart disease,55–64
+909,74,Male,VA Long Beach,asymptomatic,155.0,310.0,0.0,normal,112.0,1.0,1.5,downsloping,,,2,1,Heart disease,65+
+910,68,Male,VA Long Beach,non-anginal,134.0,254.0,1.0,normal,151.0,1.0,0.0,,,normal,0,0,No heart disease,65+
+911,51,Female,VA Long Beach,asymptomatic,114.0,258.0,1.0,lv hypertrophy,96.0,0.0,1.0,upsloping,,,0,0,No heart disease,45–54
+912,62,Male,VA Long Beach,asymptomatic,160.0,254.0,1.0,st-t abnormality,108.0,1.0,3.0,flat,,,4,1,Heart disease,55–64
+913,53,Male,VA Long Beach,asymptomatic,144.0,300.0,1.0,st-t abnormality,128.0,1.0,1.5,flat,,,3,1,Heart disease,45–54
+914,62,Male,VA Long Beach,asymptomatic,158.0,170.0,0.0,st-t abnormality,138.0,1.0,0.0,,,,1,1,Heart disease,55–64
+915,46,Male,VA Long Beach,asymptomatic,134.0,310.0,0.0,normal,126.0,0.0,0.0,,,normal,2,1,Heart disease,45–54
+916,54,Female,VA Long Beach,asymptomatic,127.0,333.0,1.0,st-t abnormality,154.0,0.0,0.0,,,,1,1,Heart disease,45–54
+917,62,Male,VA Long Beach,typical angina,,139.0,0.0,st-t abnormality,,,,,,,0,0,No heart disease,55–64
+918,55,Male,VA Long Beach,asymptomatic,122.0,223.0,1.0,st-t abnormality,100.0,0.0,0.0,,,fixed defect,2,1,Heart disease,55–64
+919,58,Male,VA Long Beach,asymptomatic,,385.0,1.0,lv hypertrophy,,,,,,,0,0,No heart disease,55–64
+920,62,Male,VA Long Beach,atypical angina,120.0,254.0,0.0,lv hypertrophy,93.0,1.0,0.0,,,,1,1,Heart disease,55–64

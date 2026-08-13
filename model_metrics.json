@@ -1,0 +1,42 @@
+{
+  "auc": 0.878,
+  "accuracy": 0.788,
+  "true_negative": 319,
+  "false_positive": 92,
+  "false_negative": 103,
+  "true_positive": 406,
+  "top_odds_ratios": [
+    {
+      "feature": "categorical__sex_Male",
+      "odds_ratio": 4.13
+    },
+    {
+      "feature": "categorical__exang_1.0",
+      "odds_ratio": 2.5
+    },
+    {
+      "feature": "categorical__cp_atypical angina",
+      "odds_ratio": 0.13
+    },
+    {
+      "feature": "numeric__oldpeak",
+      "odds_ratio": 1.77
+    },
+    {
+      "feature": "categorical__cp_non-anginal",
+      "odds_ratio": 0.28
+    },
+    {
+      "feature": "categorical__cp_typical angina",
+      "odds_ratio": 0.36
+    },
+    {
+      "feature": "categorical__fbs_1.0",
+      "odds_ratio": 1.43
+    },
+    {
+      "feature": "categorical__slope_flat",
+      "odds_ratio": 1.42
+    }
+  ]
+}
